@@ -1,0 +1,1000 @@
+Order_ID,Order_Date,Customer,City,State,Region,Category,Product,Quantity,Sales,Cost,Discount,Payment_Mode,Profit,Year,Month
+1001,2024-06-22,Vivek,Indore,MP,Central,Electronics,Laptop,1,66873,44848,1222,Card,22025,2024,6
+1002,2023-02-16,Neha,Mumbai,Maharashtra,West,Furniture,Table,9,13491,11323,1578,Cash,2168,2023,2
+1003,2023-03-05,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,8,16095,13399,2023,Net Banking,2696,2023,3
+1004,2023-06-16,Karan,Indore,MP,Central,Furniture,Table,5,7264,4689,355,Net Banking,2575,2023,6
+1005,2023-04-11,Rahul,Mumbai,Maharashtra,West,Office,Mouse,5,15451,13476,691,Card,1975,2023,4
+1006,2024-02-25,Sneha,Delhi,Delhi,North,Electronics,Monitor,8,81527,49778,2408,Net Banking,31749,2024,2
+1007,2024-12-22,Aman,Jaipur,Rajasthan,North,Furniture,Chair,1,1993,1221,2555,Net Banking,772,2024,12
+1008,2023-07-08,Sneha,Delhi,Delhi,North,Furniture,Sofa,5,40384,35360,1088,Card,5024,2023,7
+1010,2023-05-10,Rohan,Indore,MP,Central,Furniture,Sofa,1,46111,32824,2882,Card,13287,2023,5
+1011,2024-06-15,Aman,Mumbai,Maharashtra,West,Furniture,Sofa,8,23488,17897,670,Card,5591,2024,6
+1012,2024-09-07,Karan,Chennai,Tamil Nadu,South,Electronics,Monitor,3,4008,3215,2627,Card,793,2024,9
+1013,2023-01-29,Pooja,Chennai,Tamil Nadu,South,Furniture,Sofa,5,35448,23177,151,Net Banking,12271,2023,1
+1014,2024-11-29,Neha,Indore,MP,Central,Furniture,Sofa,10,8206,5639,506,Card,2567,2024,11
+1015,2023-09-12,Neha,Chennai,Tamil Nadu,South,Electronics,Monitor,1,66986,41413,1964,Cash,25573,2023,9
+1016,2023-07-02,Priya,Chennai,Tamil Nadu,South,Furniture,Table,10,18525,11752,982,Card,6773,2023,7
+1017,2024-12-07,Pooja,Mumbai,Maharashtra,West,Electronics,Mobile,5,16846,12328,2809,UPI,4518,2024,12
+1018,2024-04-06,Rohan,Delhi,Delhi,North,Furniture,Sofa,10,15107,10198,540,Net Banking,4909,2024,4
+1020,2024-03-23,Vivek,Jaipur,Rajasthan,North,Furniture,Chair,7,55384,40282,908,Net Banking,15102,2024,3
+1021,2024-02-12,Vivek,Indore,MP,Central,Office,Keyboard,2,62155,37326,2969,Cash,24829,2024,2
+1022,2024-01-27,Vivek,Delhi,Delhi,North,Office,Mouse,1,32601,26046,2236,UPI,6555,2024,1
+1023,2023-04-26,Sneha,Chennai,Tamil Nadu,South,Office,Keyboard,8,80769,48364,1181,Card,32405,2023,4
+1024,2023-09-30,Rohan,Jaipur,Rajasthan,North,Furniture,Table,2,27039,19371,1469,Card,7668,2023,9
+1025,2024-05-16,Aman,Delhi,Delhi,North,Office,Keyboard,5,68210,40712,1511,Cash,27498,2024,5
+1026,2024-12-25,Neha,Delhi,Delhi,North,Furniture,Sofa,1,33770,21144,1915,Card,12626,2024,12
+1027,2023-03-21,Neha,Delhi,Delhi,North,Office,Keyboard,9,13471,11800,2895,UPI,1671,2023,3
+1028,2023-10-29,Neha,Mumbai,Maharashtra,West,Furniture,Sofa,7,49050,40142,1439,Cash,8908,2023,10
+1029,2024-04-08,Priya,Jaipur,Rajasthan,North,Office,Notebook,9,26020,15549,1175,Cash,10471,2024,4
+1030,2024-01-04,Arjun,Jaipur,Rajasthan,North,Office,Notebook,6,43867,32332,1487,Net Banking,11535,2024,1
+1031,2023-11-27,Vivek,Jaipur,Rajasthan,North,Furniture,Chair,7,40612,33841,128,Net Banking,6771,2023,11
+1032,2023-02-10,Rohan,Mumbai,Maharashtra,West,Furniture,Sofa,8,6747,5998,442,Net Banking,749,2023,2
+1033,2023-11-11,Arjun,Mumbai,Maharashtra,West,Furniture,Chair,4,8504,7076,2438,Net Banking,1428,2023,11
+1034,2023-09-03,Rohan,Indore,MP,Central,Electronics,Monitor,4,38461,29840,1768,Cash,8621,2023,9
+1035,2024-12-06,Vivek,Mumbai,Maharashtra,West,Electronics,Monitor,9,58899,43122,2217,Cash,15777,2024,12
+1036,2024-08-30,Pooja,Indore,MP,Central,Office,Mouse,8,16371,10259,1128,Card,6112,2024,8
+1037,2023-07-07,Rohan,Mumbai,Maharashtra,West,Furniture,Sofa,8,39953,29668,2204,Card,10285,2023,7
+1038,2023-02-08,Vivek,Indore,MP,Central,Electronics,Mobile,9,53058,39318,205,Cash,13740,2023,2
+1039,2024-11-12,Arjun,Jaipur,Rajasthan,North,Office,Keyboard,3,58303,46975,2362,Net Banking,11328,2024,11
+1040,2024-07-20,Neha,Chennai,Tamil Nadu,South,Furniture,Sofa,1,35351,22021,2595,Card,13330,2024,7
+1041,2024-11-09,Aman,Delhi,Delhi,North,Office,Keyboard,5,62240,39984,1316,Card,22256,2024,11
+1042,2023-01-04,Priya,Chennai,Tamil Nadu,South,Office,Notebook,1,62151,37964,1282,Cash,24187,2023,1
+1043,2024-12-09,Rohan,Mumbai,Maharashtra,West,Electronics,Monitor,6,55201,37705,1730,Cash,17496,2024,12
+1044,2023-10-18,Sneha,Mumbai,Maharashtra,West,Electronics,Mobile,4,25364,19815,690,Cash,5549,2023,10
+1045,2023-11-16,Rahul,Chennai,Tamil Nadu,South,Furniture,Table,10,37936,27776,1042,Cash,10160,2023,11
+1046,2023-10-07,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,3,73170,49663,2521,Card,23507,2023,10
+1047,2024-05-06,Neha,Delhi,Delhi,North,Electronics,Monitor,8,59125,45248,1759,UPI,13877,2024,5
+1048,2024-08-23,Arjun,Indore,MP,Central,Office,Mouse,1,41870,31636,1835,Cash,10234,2024,8
+1049,2024-10-12,Priya,Delhi,Delhi,North,Office,Keyboard,9,40293,34957,214,Cash,5336,2024,10
+1050,2024-11-27,Aman,Chennai,Tamil Nadu,South,Office,Notebook,10,65256,41609,83,UPI,23647,2024,11
+1051,2024-11-14,Arjun,Delhi,Delhi,North,Electronics,Monitor,9,58571,36067,1226,Card,22504,2024,11
+1052,2023-05-21,Arjun,Jaipur,Rajasthan,North,Electronics,Laptop,4,29868,18042,1034,UPI,11826,2023,5
+1053,2023-01-20,Neha,Indore,MP,Central,Electronics,Laptop,4,57851,46479,734,Cash,11372,2023,1
+1054,2023-10-23,Vivek,Indore,MP,Central,Electronics,Mobile,9,41655,36096,60,Cash,5559,2023,10
+1055,2023-11-13,Neha,Mumbai,Maharashtra,West,Office,Mouse,5,28075,22452,961,Net Banking,5623,2023,11
+1056,2024-03-10,Priya,Delhi,Delhi,North,Office,Keyboard,6,41237,37227,2809,Net Banking,4010,2024,3
+1057,2023-06-23,Vivek,Mumbai,Maharashtra,West,Electronics,Mobile,5,35211,23313,2091,Card,11898,2023,6
+1058,2023-10-30,Karan,Chennai,Tamil Nadu,South,Office,Keyboard,4,17099,10543,2220,Card,6556,2023,10
+1059,2023-04-17,Priya,Jaipur,Rajasthan,North,Electronics,Mobile,2,5899,4808,559,Cash,1091,2023,4
+1060,2024-09-30,Rohan,Chennai,Tamil Nadu,South,Electronics,Laptop,5,4139,3230,2061,Cash,909,2024,9
+1061,2024-06-15,Rohan,Chennai,Tamil Nadu,South,Furniture,Chair,6,71675,49311,1932,UPI,22364,2024,6
+1062,2024-04-11,Rahul,Delhi,Delhi,North,Office,Keyboard,8,63523,39578,73,UPI,23945,2024,4
+1063,2023-03-05,Aman,Jaipur,Rajasthan,North,Electronics,Laptop,4,20477,15417,1997,Cash,5060,2023,3
+1064,2024-12-06,Neha,Jaipur,Rajasthan,North,Office,Keyboard,5,28308,17455,2733,Card,10853,2024,12
+1065,2024-06-27,Sneha,Chennai,Tamil Nadu,South,Furniture,Table,7,21176,15489,1544,UPI,5687,2024,6
+1066,2023-06-17,Neha,Jaipur,Rajasthan,North,Furniture,Chair,10,3808,2810,1351,Card,998,2023,6
+1067,2024-02-29,Arjun,Mumbai,Maharashtra,West,Electronics,Laptop,2,32589,25445,2295,Card,7144,2024,2
+1068,2024-10-06,Neha,Jaipur,Rajasthan,North,Electronics,Mobile,6,41426,30608,317,Cash,10818,2024,10
+1069,2024-06-23,Aman,Jaipur,Rajasthan,North,Furniture,Sofa,8,51058,43055,2635,Net Banking,8003,2024,6
+1070,2023-07-27,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,7,17070,13747,2527,Net Banking,3323,2023,7
+1071,2024-05-04,Priya,Delhi,Delhi,North,Office,Notebook,9,22195,14086,1829,Card,8109,2024,5
+1072,2024-10-23,Sneha,Chennai,Tamil Nadu,South,Office,Keyboard,1,12269,10193,2530,Card,2076,2024,10
+1073,2024-04-21,Priya,Jaipur,Rajasthan,North,Furniture,Sofa,5,12994,10704,1700,Card,2290,2024,4
+1074,2023-10-27,Sneha,Delhi,Delhi,North,Electronics,Laptop,3,36313,24898,1907,Cash,11415,2023,10
+1075,2023-07-28,Aman,Jaipur,Rajasthan,North,Electronics,Monitor,8,8483,5365,1158,UPI,3118,2023,7
+1076,2024-08-08,Arjun,Indore,MP,Central,Office,Notebook,5,12241,9888,850,Cash,2353,2024,8
+1077,2024-08-31,Aman,Jaipur,Rajasthan,North,Office,Mouse,2,46472,40430,1462,Card,6042,2024,8
+1078,2024-07-15,Rohan,Delhi,Delhi,North,Office,Mouse,7,34497,26893,1183,Net Banking,7604,2024,7
+1079,2023-08-15,Rahul,Delhi,Delhi,North,Furniture,Table,7,49629,39272,376,UPI,10357,2023,8
+1080,2024-06-28,Sneha,Chennai,Tamil Nadu,South,Electronics,Laptop,5,62385,38267,1495,Card,24118,2024,6
+1081,2023-10-25,Arjun,Jaipur,Rajasthan,North,Office,Notebook,8,12215,10102,1384,Cash,2113,2023,10
+1082,2023-09-30,Aman,Jaipur,Rajasthan,North,Furniture,Table,2,59781,44568,862,Cash,15213,2023,9
+1083,2023-12-11,Rahul,Delhi,Delhi,North,Electronics,Laptop,9,21501,17909,2622,Net Banking,3592,2023,12
+1084,2024-04-07,Aman,Indore,MP,Central,Furniture,Chair,2,5514,3518,2742,Net Banking,1996,2024,4
+1085,2024-05-10,Sneha,Chennai,Tamil Nadu,South,Electronics,Monitor,1,8504,5231,1128,UPI,3273,2024,5
+1086,2023-06-30,Neha,Mumbai,Maharashtra,West,Office,Notebook,6,24891,19042,1616,UPI,5849,2023,6
+1087,2023-04-18,Pooja,Chennai,Tamil Nadu,South,Electronics,Monitor,6,32814,19942,2286,Net Banking,12872,2023,4
+1088,2024-01-08,Rahul,Chennai,Tamil Nadu,South,Office,Notebook,10,40401,27668,295,Net Banking,12733,2024,1
+1089,2024-02-01,Vivek,Chennai,Tamil Nadu,South,Electronics,Laptop,1,42350,34322,1763,Cash,8028,2024,2
+1090,2024-05-28,Rahul,Indore,MP,Central,Furniture,Sofa,3,54112,35767,1181,Cash,18345,2024,5
+1091,2024-09-30,Karan,Jaipur,Rajasthan,North,Office,Keyboard,2,31576,20133,2676,Card,11443,2024,9
+1092,2023-09-22,Priya,Jaipur,Rajasthan,North,Electronics,Laptop,7,27692,17169,2228,UPI,10523,2023,9
+1093,2023-04-01,Neha,Indore,MP,Central,Office,Notebook,1,25170,16413,2969,Card,8757,2023,4
+1094,2023-02-21,Vivek,Delhi,Delhi,North,Furniture,Table,5,33296,20565,1691,Cash,12731,2023,2
+1095,2024-10-21,Priya,Jaipur,Rajasthan,North,Electronics,Monitor,2,16810,12066,2626,UPI,4744,2024,10
+1096,2024-08-25,Neha,Mumbai,Maharashtra,West,Office,Mouse,1,42821,28979,2217,Card,13842,2024,8
+1097,2024-11-18,Pooja,Chennai,Tamil Nadu,South,Office,Keyboard,1,11409,8071,2875,Net Banking,3338,2024,11
+1098,2024-07-30,Priya,Chennai,Tamil Nadu,South,Furniture,Chair,7,2632,1961,133,Card,671,2024,7
+1099,2023-02-19,Rohan,Indore,MP,Central,Office,Keyboard,9,64018,45649,2776,Cash,18369,2023,2
+1100,2024-03-27,Aman,Mumbai,Maharashtra,West,Office,Mouse,1,32911,23615,1230,Cash,9296,2024,3
+1101,2023-12-28,Sneha,Delhi,Delhi,North,Office,Keyboard,6,3870,2646,2457,UPI,1224,2023,12
+1102,2024-11-30,Rahul,Jaipur,Rajasthan,North,Office,Keyboard,9,43126,36736,2489,Card,6390,2024,11
+1103,2024-02-05,Priya,Mumbai,Maharashtra,West,Electronics,Laptop,8,51684,38231,2250,Card,13453,2024,2
+1104,2024-12-03,Arjun,Chennai,Tamil Nadu,South,Office,Keyboard,3,50099,33001,1489,Net Banking,17098,2024,12
+1105,2023-03-13,Rohan,Delhi,Delhi,North,Furniture,Chair,3,2892,2303,2143,Net Banking,589,2023,3
+1106,2024-12-04,Vivek,Chennai,Tamil Nadu,South,Office,Notebook,5,51694,30955,2102,Card,20739,2024,12
+1107,2024-03-20,Priya,Delhi,Delhi,North,Electronics,Monitor,6,33161,29285,963,Cash,3876,2024,3
+1108,2024-06-10,Sneha,Indore,MP,Central,Furniture,Sofa,4,8991,5388,1375,Card,3603,2024,6
+1109,2024-06-11,Aman,Chennai,Tamil Nadu,South,Electronics,Laptop,6,12451,10403,2065,UPI,2048,2024,6
+1110,2023-01-08,Aman,Delhi,Delhi,North,Electronics,Monitor,9,12058,10151,70,Card,1907,2023,1
+1111,2023-06-06,Pooja,Delhi,Delhi,North,Furniture,Table,1,9682,7605,7,Card,2077,2023,6
+1112,2023-12-12,Pooja,Indore,MP,Central,Office,Mouse,7,36466,26468,1897,UPI,9998,2023,12
+1113,2023-12-21,Neha,Chennai,Tamil Nadu,South,Office,Mouse,10,75041,44186,59,Cash,30855,2023,12
+1114,2023-06-06,Pooja,Chennai,Tamil Nadu,South,Electronics,Laptop,8,20119,16157,289,Cash,3962,2023,6
+1115,2024-05-08,Priya,Mumbai,Maharashtra,West,Office,Keyboard,5,2096,1468,1682,Card,628,2024,5
+1116,2023-05-13,Sneha,Delhi,Delhi,North,Furniture,Table,1,33152,28486,1463,Net Banking,4666,2023,5
+1117,2024-08-20,Neha,Delhi,Delhi,North,Office,Notebook,1,23008,17051,2861,Net Banking,5957,2024,8
+1118,2023-08-10,Aman,Delhi,Delhi,North,Electronics,Laptop,7,29326,22465,603,Net Banking,6861,2023,8
+1119,2024-08-03,Arjun,Jaipur,Rajasthan,North,Electronics,Mobile,3,15580,13525,778,Cash,2055,2024,8
+1120,2023-05-20,Sneha,Mumbai,Maharashtra,West,Electronics,Monitor,7,15701,9941,2997,Cash,5760,2023,5
+1121,2024-03-19,Rahul,Chennai,Tamil Nadu,South,Electronics,Laptop,2,30450,21543,1962,Net Banking,8907,2024,3
+1122,2024-12-11,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,9,6093,4186,2457,Net Banking,1907,2024,12
+1123,2023-11-19,Pooja,Chennai,Tamil Nadu,South,Office,Mouse,8,47618,39144,2567,Cash,8474,2023,11
+1124,2023-05-09,Pooja,Chennai,Tamil Nadu,South,Furniture,Table,1,11236,7429,2833,UPI,3807,2023,5
+1125,2024-10-05,Neha,Delhi,Delhi,North,Office,Keyboard,2,30750,27268,2777,UPI,3482,2024,10
+1126,2023-12-18,Rohan,Jaipur,Rajasthan,North,Office,Keyboard,8,24653,20945,944,Card,3708,2023,12
+1127,2023-07-30,Karan,Delhi,Delhi,North,Electronics,Laptop,8,9197,6389,1893,Net Banking,2808,2023,7
+1128,2024-05-08,Karan,Jaipur,Rajasthan,North,Furniture,Chair,10,14265,12785,2738,UPI,1480,2024,5
+1129,2023-06-26,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,4,6992,5275,2041,UPI,1717,2023,6
+1130,2024-01-01,Vivek,Mumbai,Maharashtra,West,Electronics,Laptop,7,32189,19800,582,UPI,12389,2024,1
+1131,2024-04-08,Sneha,Indore,MP,Central,Furniture,Sofa,7,6451,4660,737,Cash,1791,2024,4
+1132,2023-03-12,Sneha,Indore,MP,Central,Furniture,Table,4,56214,39622,2346,Net Banking,16592,2023,3
+1133,2024-11-10,Rahul,Indore,MP,Central,Office,Notebook,3,65535,47865,1240,Net Banking,17670,2024,11
+1134,2024-04-25,Aman,Jaipur,Rajasthan,North,Electronics,Monitor,1,51124,30104,803,Card,21020,2024,4
+1135,2023-03-30,Vivek,Indore,MP,Central,Furniture,Sofa,10,52353,39174,2734,UPI,13179,2023,3
+1136,2024-06-21,Karan,Mumbai,Maharashtra,West,Office,Mouse,1,80138,49190,2308,Net Banking,30948,2024,6
+1137,2023-06-19,Rahul,Jaipur,Rajasthan,North,Office,Keyboard,8,13157,11533,2699,Card,1624,2023,6
+1138,2024-04-25,Arjun,Jaipur,Rajasthan,North,Office,Notebook,1,19002,15184,2999,UPI,3818,2024,4
+1139,2023-11-03,Karan,Chennai,Tamil Nadu,South,Furniture,Table,8,9348,6627,113,Card,2721,2023,11
+1140,2023-11-26,Neha,Jaipur,Rajasthan,North,Office,Mouse,9,44133,31936,2187,Net Banking,12197,2023,11
+1141,2024-11-02,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,7,8043,6927,2832,Card,1116,2024,11
+1142,2024-02-22,Aman,Indore,MP,Central,Office,Keyboard,8,51469,30753,1340,Cash,20716,2024,2
+1143,2024-05-21,Priya,Jaipur,Rajasthan,North,Electronics,Monitor,5,40424,34753,1438,UPI,5671,2024,5
+1144,2023-08-28,Pooja,Chennai,Tamil Nadu,South,Furniture,Table,2,15495,12855,1781,Net Banking,2640,2023,8
+1145,2024-07-28,Arjun,Mumbai,Maharashtra,West,Office,Notebook,9,2809,1993,762,UPI,816,2024,7
+1146,2023-02-17,Aman,Jaipur,Rajasthan,North,Furniture,Table,4,10228,6683,38,Net Banking,3545,2023,2
+1147,2024-05-25,Arjun,Mumbai,Maharashtra,West,Office,Mouse,8,41772,25238,1374,UPI,16534,2024,5
+1148,2023-07-22,Aman,Indore,MP,Central,Furniture,Table,8,45190,38042,1062,UPI,7148,2023,7
+1149,2023-06-10,Arjun,Indore,MP,Central,Office,Notebook,8,25116,21187,360,Net Banking,3929,2023,6
+1150,2024-03-12,Sneha,Chennai,Tamil Nadu,South,Electronics,Monitor,9,17950,12848,660,Card,5102,2024,3
+1151,2023-11-22,Karan,Mumbai,Maharashtra,West,Office,Notebook,6,28626,23044,757,Card,5582,2023,11
+1152,2024-03-07,Pooja,Chennai,Tamil Nadu,South,Electronics,Laptop,6,37508,27276,1427,Card,10232,2024,3
+1153,2023-04-04,Aman,Delhi,Delhi,North,Office,Keyboard,7,44500,33938,2351,Cash,10562,2023,4
+1154,2023-10-26,Neha,Indore,MP,Central,Furniture,Chair,8,49713,30084,2143,Net Banking,19629,2023,10
+1155,2023-07-11,Priya,Chennai,Tamil Nadu,South,Electronics,Laptop,9,52913,38895,1338,UPI,14018,2023,7
+1156,2024-11-16,Rohan,Indore,MP,Central,Office,Mouse,2,47251,29268,1595,Net Banking,17983,2024,11
+1157,2024-05-14,Neha,Indore,MP,Central,Furniture,Table,8,18521,12114,1788,Net Banking,6407,2024,5
+1158,2024-11-30,Sneha,Mumbai,Maharashtra,West,Office,Notebook,5,23713,19541,1427,Card,4172,2024,11
+1159,2023-05-22,Karan,Indore,MP,Central,Electronics,Mobile,8,41629,27785,1658,Card,13844,2023,5
+1160,2023-11-26,Priya,Jaipur,Rajasthan,North,Office,Notebook,6,40605,35516,2537,UPI,5089,2023,11
+1161,2024-09-16,Priya,Jaipur,Rajasthan,North,Furniture,Chair,10,70542,48001,531,UPI,22541,2024,9
+1162,2024-07-26,Neha,Mumbai,Maharashtra,West,Electronics,Mobile,2,18844,15084,1111,Card,3760,2024,7
+1163,2024-10-26,Aman,Chennai,Tamil Nadu,South,Office,Notebook,4,42959,33383,46,Net Banking,9576,2024,10
+1164,2023-07-12,Aman,Mumbai,Maharashtra,West,Office,Keyboard,9,42424,28465,2989,Net Banking,13959,2023,7
+1165,2023-07-07,Sneha,Mumbai,Maharashtra,West,Electronics,Mobile,1,63871,38129,266,Card,25742,2023,7
+1166,2023-01-21,Karan,Mumbai,Maharashtra,West,Office,Mouse,5,63616,38051,1693,Card,25565,2023,1
+1167,2024-04-16,Karan,Delhi,Delhi,North,Office,Notebook,1,62854,41322,1733,Card,21532,2024,4
+1168,2024-05-20,Sneha,Indore,MP,Central,Furniture,Table,10,38073,28169,2765,UPI,9904,2024,5
+1169,2024-02-19,Arjun,Jaipur,Rajasthan,North,Electronics,Monitor,7,22333,17994,674,Cash,4339,2024,2
+1170,2023-12-01,Vivek,Chennai,Tamil Nadu,South,Furniture,Table,9,22644,18539,1155,Card,4105,2023,12
+1171,2024-08-02,Karan,Delhi,Delhi,North,Electronics,Mobile,9,44458,29840,946,Cash,14618,2024,8
+1172,2023-11-16,Vivek,Delhi,Delhi,North,Office,Keyboard,3,29654,25101,902,Cash,4553,2023,11
+1173,2023-12-22,Vivek,Delhi,Delhi,North,Office,Keyboard,4,71369,47894,169,UPI,23475,2023,12
+1174,2023-02-11,Sneha,Chennai,Tamil Nadu,South,Office,Mouse,2,56559,37189,1846,Net Banking,19370,2023,2
+1175,2024-12-17,Neha,Jaipur,Rajasthan,North,Furniture,Sofa,3,54162,37943,755,UPI,16219,2024,12
+1176,2024-09-23,Sneha,Delhi,Delhi,North,Electronics,Monitor,9,32708,25679,236,Net Banking,7029,2024,9
+1177,2023-08-30,Pooja,Indore,MP,Central,Furniture,Chair,4,7678,5953,474,Net Banking,1725,2023,8
+1178,2023-03-25,Rohan,Mumbai,Maharashtra,West,Furniture,Chair,2,9978,7586,393,Card,2392,2023,3
+1179,2023-12-20,Sneha,Indore,MP,Central,Furniture,Table,9,28223,22380,1782,Net Banking,5843,2023,12
+1180,2024-09-23,Rohan,Mumbai,Maharashtra,West,Office,Notebook,6,59159,41357,224,Card,17802,2024,9
+1181,2024-02-27,Rohan,Delhi,Delhi,North,Electronics,Monitor,9,69307,43101,2788,Cash,26206,2024,2
+1182,2023-05-14,Aman,Jaipur,Rajasthan,North,Furniture,Sofa,3,10229,6158,1207,Net Banking,4071,2023,5
+1183,2024-05-01,Neha,Delhi,Delhi,North,Office,Notebook,4,47018,32893,557,Net Banking,14125,2024,5
+1184,2023-12-01,Karan,Delhi,Delhi,North,Furniture,Sofa,7,52027,31252,2790,Cash,20775,2023,12
+1185,2024-10-17,Priya,Jaipur,Rajasthan,North,Office,Keyboard,10,26234,18619,1140,Net Banking,7615,2024,10
+1186,2023-04-30,Arjun,Delhi,Delhi,North,Electronics,Mobile,6,57920,42558,1332,Cash,15362,2023,4
+1187,2023-11-11,Sneha,Jaipur,Rajasthan,North,Office,Mouse,1,70539,44924,1572,Cash,25615,2023,11
+1188,2023-05-23,Pooja,Delhi,Delhi,North,Electronics,Mobile,3,55108,33219,2812,Cash,21889,2023,5
+1189,2023-07-18,Arjun,Jaipur,Rajasthan,North,Furniture,Sofa,1,55339,48516,2536,Cash,6823,2023,7
+1190,2024-08-20,Sneha,Indore,MP,Central,Furniture,Table,5,25554,18191,2034,UPI,7363,2024,8
+1191,2023-03-13,Rohan,Chennai,Tamil Nadu,South,Office,Mouse,9,16985,14191,1421,Card,2794,2023,3
+1192,2023-12-28,Rahul,Mumbai,Maharashtra,West,Furniture,Sofa,4,71779,44848,865,Net Banking,26931,2023,12
+1193,2024-02-01,Neha,Delhi,Delhi,North,Furniture,Sofa,2,37119,23165,2744,Cash,13954,2024,2
+1194,2023-04-01,Pooja,Delhi,Delhi,North,Electronics,Mobile,7,30073,21298,503,Card,8775,2023,4
+1195,2024-12-16,Rahul,Mumbai,Maharashtra,West,Office,Notebook,6,1440,1163,1140,Cash,277,2024,12
+1196,2023-04-09,Vivek,Jaipur,Rajasthan,North,Furniture,Chair,2,29549,17750,1274,Cash,11799,2023,4
+1197,2024-07-07,Sneha,Indore,MP,Central,Furniture,Sofa,4,11028,9086,274,Card,1942,2024,7
+1198,2023-11-06,Vivek,Indore,MP,Central,Furniture,Sofa,1,28637,17925,1719,Net Banking,10712,2023,11
+1199,2024-10-02,Neha,Delhi,Delhi,North,Electronics,Laptop,4,2950,2613,2643,UPI,337,2024,10
+1200,2023-02-21,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,9,78305,49739,2885,Card,28566,2023,2
+1201,2024-11-03,Neha,Delhi,Delhi,North,Furniture,Chair,9,20960,12642,2551,Card,8318,2024,11
+1202,2024-08-02,Sneha,Delhi,Delhi,North,Electronics,Monitor,2,40422,25290,2979,Cash,15132,2024,8
+1203,2023-06-24,Arjun,Indore,MP,Central,Electronics,Mobile,4,7469,6313,1997,UPI,1156,2023,6
+1204,2023-11-18,Sneha,Mumbai,Maharashtra,West,Office,Mouse,7,74187,49111,2609,Card,25076,2023,11
+1205,2024-07-12,Priya,Jaipur,Rajasthan,North,Furniture,Chair,10,19780,12683,571,UPI,7097,2024,7
+1206,2024-05-28,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,5,29112,18394,51,Net Banking,10718,2024,5
+1207,2023-10-10,Pooja,Mumbai,Maharashtra,West,Furniture,Sofa,5,46681,34989,1242,Net Banking,11692,2023,10
+1208,2024-10-20,Karan,Indore,MP,Central,Furniture,Table,7,47425,43053,2175,Card,4372,2024,10
+1209,2023-02-03,Pooja,Jaipur,Rajasthan,North,Electronics,Mobile,10,48544,42543,1589,UPI,6001,2023,2
+1210,2024-07-06,Rohan,Indore,MP,Central,Office,Keyboard,8,41118,29581,2525,UPI,11537,2024,7
+1211,2024-05-16,Karan,Mumbai,Maharashtra,West,Office,Keyboard,6,53803,44829,567,Card,8974,2024,5
+1212,2023-03-07,Karan,Jaipur,Rajasthan,North,Electronics,Laptop,9,24307,21405,2077,Net Banking,2902,2023,3
+1213,2023-07-17,Priya,Chennai,Tamil Nadu,South,Office,Mouse,8,2138,1365,657,Net Banking,773,2023,7
+1214,2023-04-14,Vivek,Mumbai,Maharashtra,West,Electronics,Monitor,10,23012,16203,2030,UPI,6809,2023,4
+1215,2023-12-15,Aman,Delhi,Delhi,North,Electronics,Laptop,1,34240,27178,625,Cash,7062,2023,12
+1216,2023-06-10,Priya,Jaipur,Rajasthan,North,Electronics,Laptop,3,43319,35215,933,UPI,8104,2023,6
+1217,2023-05-04,Rohan,Delhi,Delhi,North,Office,Keyboard,10,32923,20192,1184,UPI,12731,2023,5
+1218,2023-08-05,Vivek,Jaipur,Rajasthan,North,Furniture,Sofa,4,10562,8434,1315,UPI,2128,2023,8
+1219,2024-04-15,Karan,Jaipur,Rajasthan,North,Electronics,Monitor,2,35976,23377,942,UPI,12599,2024,4
+1220,2023-05-25,Rahul,Mumbai,Maharashtra,West,Furniture,Table,7,21311,12809,1418,Card,8502,2023,5
+1221,2024-02-27,Rohan,Mumbai,Maharashtra,West,Office,Keyboard,4,22294,19517,933,UPI,2777,2024,2
+1222,2023-09-04,Sneha,Delhi,Delhi,North,Electronics,Monitor,3,49755,38037,2547,Cash,11718,2023,9
+1223,2023-08-25,Karan,Mumbai,Maharashtra,West,Office,Keyboard,7,9743,5894,2482,UPI,3849,2023,8
+1224,2023-11-12,Sneha,Indore,MP,Central,Furniture,Chair,5,3612,2793,1266,Cash,819,2023,11
+1225,2023-05-19,Neha,Chennai,Tamil Nadu,South,Furniture,Table,5,59706,45774,1012,Cash,13932,2023,5
+1226,2024-12-18,Neha,Jaipur,Rajasthan,North,Electronics,Laptop,8,49139,37288,2946,Card,11851,2024,12
+1227,2024-09-27,Karan,Chennai,Tamil Nadu,South,Electronics,Monitor,3,25146,15364,484,Cash,9782,2024,9
+1228,2023-05-20,Karan,Indore,MP,Central,Furniture,Chair,7,32641,29139,1964,UPI,3502,2023,5
+1229,2024-09-27,Neha,Mumbai,Maharashtra,West,Office,Mouse,5,40701,25043,355,UPI,15658,2024,9
+1230,2023-06-14,Vivek,Indore,MP,Central,Electronics,Laptop,5,63845,47162,747,Cash,16683,2023,6
+1231,2024-10-23,Rohan,Mumbai,Maharashtra,West,Electronics,Monitor,6,31266,24549,919,Net Banking,6717,2024,10
+1232,2024-07-09,Sneha,Delhi,Delhi,North,Electronics,Monitor,1,54443,35106,2985,Cash,19337,2024,7
+1233,2023-08-23,Rohan,Mumbai,Maharashtra,West,Electronics,Monitor,6,52190,41942,2637,Cash,10248,2023,8
+1234,2024-02-21,Neha,Mumbai,Maharashtra,West,Office,Keyboard,6,70536,49215,2141,Cash,21321,2024,2
+1235,2023-09-17,Pooja,Jaipur,Rajasthan,North,Electronics,Laptop,3,39027,35134,716,Cash,3893,2023,9
+1236,2024-11-02,Rahul,Delhi,Delhi,North,Office,Notebook,1,28342,20810,2783,UPI,7532,2024,11
+1237,2024-10-11,Priya,Chennai,Tamil Nadu,South,Electronics,Monitor,8,14198,9135,2831,UPI,5063,2024,10
+1238,2023-12-21,Pooja,Mumbai,Maharashtra,West,Electronics,Laptop,4,9112,6227,1304,Net Banking,2885,2023,12
+1239,2024-01-25,Pooja,Mumbai,Maharashtra,West,Electronics,Mobile,5,18944,14100,2342,UPI,4844,2024,1
+1240,2024-11-06,Rohan,Indore,MP,Central,Office,Mouse,1,17128,12926,1060,UPI,4202,2024,11
+1241,2024-05-18,Vivek,Delhi,Delhi,North,Furniture,Sofa,8,67980,42259,2960,UPI,25721,2024,5
+1242,2023-08-05,Neha,Jaipur,Rajasthan,North,Office,Mouse,2,16479,14613,1438,UPI,1866,2023,8
+1243,2023-07-06,Priya,Mumbai,Maharashtra,West,Electronics,Laptop,9,32273,24019,1110,Net Banking,8254,2023,7
+1244,2023-08-31,Rahul,Mumbai,Maharashtra,West,Electronics,Mobile,3,38426,23145,1452,Card,15281,2023,8
+1245,2024-11-08,Priya,Indore,MP,Central,Furniture,Sofa,3,23546,15755,1938,Net Banking,7791,2024,11
+1246,2023-08-05,Karan,Mumbai,Maharashtra,West,Furniture,Chair,10,43515,27470,2827,Net Banking,16045,2023,8
+1247,2023-12-15,Pooja,Indore,MP,Central,Office,Mouse,3,45942,41591,1684,UPI,4351,2023,12
+1248,2024-11-07,Neha,Jaipur,Rajasthan,North,Office,Keyboard,5,75017,45689,2056,UPI,29328,2024,11
+1249,2024-12-20,Vivek,Delhi,Delhi,North,Electronics,Monitor,8,21352,13553,989,Cash,7799,2024,12
+1250,2023-01-31,Karan,Mumbai,Maharashtra,West,Furniture,Chair,1,28416,17856,22,Net Banking,10560,2023,1
+1251,2024-10-16,Arjun,Jaipur,Rajasthan,North,Office,Mouse,10,50979,34926,335,Card,16053,2024,10
+1252,2024-12-16,Karan,Indore,MP,Central,Furniture,Sofa,3,5603,3573,2778,Net Banking,2030,2024,12
+1253,2023-09-24,Neha,Delhi,Delhi,North,Office,Notebook,5,55051,39137,2068,Cash,15914,2023,9
+1254,2023-05-02,Priya,Chennai,Tamil Nadu,South,Office,Notebook,3,64021,40395,1124,Card,23626,2023,5
+1255,2024-08-25,Vivek,Chennai,Tamil Nadu,South,Electronics,Monitor,4,20164,12267,1843,UPI,7897,2024,8
+1256,2024-07-07,Arjun,Jaipur,Rajasthan,North,Office,Mouse,6,57423,48788,2180,Card,8635,2024,7
+1257,2023-08-21,Sneha,Jaipur,Rajasthan,North,Furniture,Sofa,4,40520,26093,1734,Card,14427,2023,8
+1258,2024-07-06,Priya,Chennai,Tamil Nadu,South,Furniture,Sofa,1,31013,27146,2465,Card,3867,2024,7
+1259,2024-03-25,Rohan,Mumbai,Maharashtra,West,Office,Notebook,6,60643,45600,805,Card,15043,2024,3
+1260,2023-08-18,Priya,Mumbai,Maharashtra,West,Electronics,Monitor,4,3123,2652,2556,Net Banking,471,2023,8
+1261,2023-12-26,Karan,Mumbai,Maharashtra,West,Furniture,Sofa,4,71343,42537,879,Net Banking,28806,2023,12
+1262,2023-07-06,Aman,Chennai,Tamil Nadu,South,Office,Notebook,2,55208,40116,693,Net Banking,15092,2023,7
+1263,2024-08-06,Vivek,Jaipur,Rajasthan,North,Furniture,Table,7,55568,35056,746,Cash,20512,2024,8
+1264,2023-02-14,Vivek,Mumbai,Maharashtra,West,Furniture,Sofa,6,55558,40905,1624,Card,14653,2023,2
+1265,2024-03-15,Priya,Indore,MP,Central,Furniture,Sofa,3,25028,15663,1157,UPI,9365,2024,3
+1266,2024-06-26,Pooja,Mumbai,Maharashtra,West,Furniture,Sofa,7,21401,18592,1060,Net Banking,2809,2024,6
+1267,2024-06-05,Arjun,Chennai,Tamil Nadu,South,Office,Notebook,5,44718,37653,740,Net Banking,7065,2024,6
+1268,2023-12-29,Rahul,Chennai,Tamil Nadu,South,Furniture,Chair,8,68113,41447,272,Cash,26666,2023,12
+1269,2024-10-06,Neha,Indore,MP,Central,Office,Notebook,3,51717,45050,1652,Card,6667,2024,10
+1270,2024-04-17,Arjun,Chennai,Tamil Nadu,South,Furniture,Table,4,3482,3156,1986,Cash,326,2024,4
+1271,2023-10-14,Priya,Chennai,Tamil Nadu,South,Office,Keyboard,7,66611,41793,63,Net Banking,24818,2023,10
+1272,2023-12-02,Rahul,Mumbai,Maharashtra,West,Office,Keyboard,6,23089,13612,1411,Cash,9477,2023,12
+1273,2023-01-11,Rahul,Indore,MP,Central,Furniture,Table,6,23968,15572,690,UPI,8396,2023,1
+1274,2023-04-30,Arjun,Jaipur,Rajasthan,North,Furniture,Chair,8,25169,20278,2401,Net Banking,4891,2023,4
+1275,2024-09-06,Rohan,Mumbai,Maharashtra,West,Office,Notebook,2,57734,42501,2987,UPI,15233,2024,9
+1276,2024-01-09,Karan,Indore,MP,Central,Electronics,Monitor,1,28213,19214,364,Net Banking,8999,2024,1
+1277,2023-11-15,Sneha,Chennai,Tamil Nadu,South,Electronics,Mobile,9,35194,27078,1144,UPI,8116,2023,11
+1278,2023-12-26,Rahul,Chennai,Tamil Nadu,South,Furniture,Table,4,42078,30359,1098,UPI,11719,2023,12
+1279,2024-11-18,Priya,Mumbai,Maharashtra,West,Electronics,Monitor,6,34334,23780,1542,Cash,10554,2024,11
+1280,2023-01-02,Rohan,Mumbai,Maharashtra,West,Furniture,Table,4,63647,46986,414,Cash,16661,2023,1
+1281,2024-11-02,Pooja,Chennai,Tamil Nadu,South,Electronics,Monitor,8,12914,10397,1526,Cash,2517,2024,11
+1282,2024-12-12,Neha,Delhi,Delhi,North,Furniture,Sofa,5,48647,30369,544,Net Banking,18278,2024,12
+1283,2024-11-15,Rohan,Mumbai,Maharashtra,West,Furniture,Chair,6,32367,28356,2108,Card,4011,2024,11
+1284,2024-08-30,Neha,Delhi,Delhi,North,Electronics,Laptop,4,56818,42201,1373,Card,14617,2024,8
+1285,2024-03-20,Rahul,Chennai,Tamil Nadu,South,Electronics,Laptop,3,54295,33713,2541,Net Banking,20582,2024,3
+1286,2023-03-02,Pooja,Indore,MP,Central,Office,Notebook,8,47606,36480,19,Card,11126,2023,3
+1287,2023-12-17,Rahul,Chennai,Tamil Nadu,South,Office,Keyboard,1,1411,1230,938,Cash,181,2023,12
+1288,2023-04-06,Arjun,Jaipur,Rajasthan,North,Furniture,Table,7,21551,18604,1584,UPI,2947,2023,4
+1289,2024-02-05,Pooja,Indore,MP,Central,Furniture,Chair,8,47115,33682,1425,UPI,13433,2024,2
+1290,2023-07-08,Sneha,Chennai,Tamil Nadu,South,Electronics,Monitor,8,62492,41764,1149,Net Banking,20728,2023,7
+1291,2024-06-02,Priya,Chennai,Tamil Nadu,South,Electronics,Monitor,10,18620,13467,2121,Net Banking,5153,2024,6
+1292,2024-04-27,Aman,Indore,MP,Central,Electronics,Monitor,4,62378,45838,2648,Cash,16540,2024,4
+1293,2024-01-22,Karan,Mumbai,Maharashtra,West,Electronics,Monitor,10,64111,40478,831,Net Banking,23633,2024,1
+1294,2023-08-07,Aman,Indore,MP,Central,Office,Notebook,6,13788,10220,2522,Card,3568,2023,8
+1295,2024-08-04,Aman,Chennai,Tamil Nadu,South,Office,Keyboard,1,30296,19079,2439,Card,11217,2024,8
+1296,2023-06-01,Sneha,Mumbai,Maharashtra,West,Electronics,Laptop,6,6316,5437,1345,Card,879,2023,6
+1297,2024-12-23,Vivek,Delhi,Delhi,North,Electronics,Mobile,8,45615,28682,2765,Net Banking,16933,2024,12
+1298,2024-10-06,Rahul,Mumbai,Maharashtra,West,Office,Keyboard,2,53529,39331,575,Cash,14198,2024,10
+1299,2024-01-14,Karan,Jaipur,Rajasthan,North,Office,Keyboard,1,21455,16886,2831,Card,4569,2024,1
+1300,2023-01-25,Rohan,Jaipur,Rajasthan,North,Electronics,Mobile,4,29013,18696,2225,Cash,10317,2023,1
+1301,2024-08-22,Pooja,Indore,MP,Central,Office,Notebook,2,37344,25072,544,Cash,12272,2024,8
+1302,2024-11-04,Pooja,Mumbai,Maharashtra,West,Office,Mouse,2,53979,37790,422,Net Banking,16189,2024,11
+1303,2024-06-12,Priya,Mumbai,Maharashtra,West,Furniture,Chair,7,12883,9985,1285,Net Banking,2898,2024,6
+1304,2024-10-01,Arjun,Mumbai,Maharashtra,West,Electronics,Mobile,9,4561,4020,1447,Card,541,2024,10
+1305,2024-01-23,Vivek,Delhi,Delhi,North,Office,Notebook,6,3479,2368,1192,Cash,1111,2024,1
+1306,2023-06-30,Pooja,Delhi,Delhi,North,Electronics,Mobile,8,3309,2757,2573,UPI,552,2023,6
+1307,2023-09-01,Rohan,Indore,MP,Central,Furniture,Chair,10,59332,36837,1498,Cash,22495,2023,9
+1308,2023-05-26,Karan,Jaipur,Rajasthan,North,Electronics,Mobile,4,3833,3045,2857,Card,788,2023,5
+1309,2024-10-05,Neha,Delhi,Delhi,North,Office,Mouse,8,35349,29415,2109,Card,5934,2024,10
+1310,2024-09-17,Pooja,Chennai,Tamil Nadu,South,Electronics,Mobile,8,17225,14996,1657,Card,2229,2024,9
+1311,2024-08-03,Karan,Mumbai,Maharashtra,West,Electronics,Mobile,2,35995,25873,1641,UPI,10122,2024,8
+1312,2024-08-12,Rahul,Delhi,Delhi,North,Furniture,Table,10,68979,44010,613,Cash,24969,2024,8
+1313,2024-03-25,Karan,Delhi,Delhi,North,Office,Keyboard,1,34739,22952,2772,Card,11787,2024,3
+1314,2023-02-05,Aman,Jaipur,Rajasthan,North,Office,Notebook,4,13484,9534,1546,Cash,3950,2023,2
+1315,2024-01-05,Rohan,Delhi,Delhi,North,Office,Mouse,6,22031,15986,1533,UPI,6045,2024,1
+1316,2023-03-20,Neha,Chennai,Tamil Nadu,South,Furniture,Table,8,27631,16309,1035,Net Banking,11322,2023,3
+1317,2023-08-19,Rahul,Chennai,Tamil Nadu,South,Electronics,Monitor,7,48576,35545,2072,Card,13031,2023,8
+1318,2023-01-20,Vivek,Mumbai,Maharashtra,West,Furniture,Sofa,5,32732,22286,1026,Net Banking,10446,2023,1
+1319,2024-06-07,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,1,77458,48592,1131,Net Banking,28866,2024,6
+1320,2024-12-03,Rohan,Chennai,Tamil Nadu,South,Office,Notebook,3,59531,40142,694,Cash,19389,2024,12
+1321,2024-02-19,Karan,Chennai,Tamil Nadu,South,Office,Mouse,9,26991,24465,2358,Net Banking,2526,2024,2
+1322,2024-12-29,Karan,Indore,MP,Central,Office,Notebook,4,30066,22555,1965,Net Banking,7511,2024,12
+1323,2023-01-19,Arjun,Jaipur,Rajasthan,North,Electronics,Monitor,6,8702,7451,2325,Card,1251,2023,1
+1324,2024-04-21,Sneha,Mumbai,Maharashtra,West,Electronics,Laptop,4,69147,42814,2327,Cash,26333,2024,4
+1325,2023-03-06,Rahul,Chennai,Tamil Nadu,South,Furniture,Sofa,4,22302,14194,1739,Cash,8108,2023,3
+1326,2024-03-10,Arjun,Indore,MP,Central,Office,Mouse,8,26361,23291,1820,Cash,3070,2024,3
+1327,2024-08-02,Aman,Delhi,Delhi,North,Office,Mouse,9,28108,22098,2853,Cash,6010,2024,8
+1328,2023-08-29,Neha,Jaipur,Rajasthan,North,Furniture,Chair,9,5849,4222,832,Cash,1627,2023,8
+1329,2024-10-18,Karan,Indore,MP,Central,Electronics,Monitor,6,46373,41085,1544,UPI,5288,2024,10
+1330,2023-05-28,Karan,Jaipur,Rajasthan,North,Furniture,Chair,9,15891,10062,1202,Cash,5829,2023,5
+1331,2024-06-28,Sneha,Indore,MP,Central,Furniture,Sofa,1,71099,47057,508,UPI,24042,2024,6
+1332,2024-06-16,Priya,Indore,MP,Central,Office,Keyboard,5,63987,38990,1174,Net Banking,24997,2024,6
+1333,2024-06-11,Pooja,Jaipur,Rajasthan,North,Furniture,Sofa,8,36189,30085,456,Cash,6104,2024,6
+1334,2023-02-21,Vivek,Chennai,Tamil Nadu,South,Electronics,Mobile,3,9802,7469,1834,UPI,2333,2023,2
+1335,2024-07-23,Priya,Delhi,Delhi,North,Furniture,Sofa,2,50147,29978,254,Card,20169,2024,7
+1336,2023-06-10,Vivek,Indore,MP,Central,Office,Keyboard,10,56935,45229,1623,Cash,11706,2023,6
+1337,2024-02-05,Neha,Delhi,Delhi,North,Electronics,Mobile,9,35593,26387,2979,Card,9206,2024,2
+1338,2024-12-05,Karan,Delhi,Delhi,North,Office,Notebook,10,29238,22711,516,Cash,6527,2024,12
+1339,2024-09-24,Rahul,Jaipur,Rajasthan,North,Office,Notebook,4,48947,33648,2253,Cash,15299,2024,9
+1340,2024-08-21,Pooja,Mumbai,Maharashtra,West,Furniture,Table,3,51444,40211,2716,Net Banking,11233,2024,8
+1341,2024-10-26,Aman,Mumbai,Maharashtra,West,Furniture,Table,7,41294,26979,2794,Card,14315,2024,10
+1342,2023-06-05,Sneha,Chennai,Tamil Nadu,South,Electronics,Laptop,6,70595,42179,2549,Card,28416,2023,6
+1343,2023-09-18,Rohan,Chennai,Tamil Nadu,South,Electronics,Mobile,1,60776,44831,1502,Cash,15945,2023,9
+1344,2024-08-31,Neha,Mumbai,Maharashtra,West,Electronics,Mobile,8,48836,38483,2864,UPI,10353,2024,8
+1345,2023-06-13,Sneha,Indore,MP,Central,Office,Keyboard,8,56129,44491,84,Card,11638,2023,6
+1346,2024-08-09,Pooja,Indore,MP,Central,Office,Notebook,10,23571,19539,2009,Card,4032,2024,8
+1347,2024-10-04,Vivek,Mumbai,Maharashtra,West,Office,Mouse,2,46675,32461,649,Cash,14214,2024,10
+1348,2023-06-25,Aman,Mumbai,Maharashtra,West,Electronics,Mobile,8,28667,17111,2840,UPI,11556,2023,6
+1349,2023-11-03,Rohan,Chennai,Tamil Nadu,South,Furniture,Sofa,10,10337,7787,1161,UPI,2550,2023,11
+1350,2023-07-04,Vivek,Chennai,Tamil Nadu,South,Furniture,Sofa,7,40674,36640,1920,Card,4034,2023,7
+1351,2024-11-06,Arjun,Jaipur,Rajasthan,North,Furniture,Chair,10,64384,40956,1983,Net Banking,23428,2024,11
+1352,2024-03-22,Rahul,Delhi,Delhi,North,Office,Notebook,9,27214,22705,2787,Card,4509,2024,3
+1353,2023-09-11,Neha,Mumbai,Maharashtra,West,Furniture,Table,8,43430,35111,1558,Net Banking,8319,2023,9
+1354,2024-01-22,Sneha,Mumbai,Maharashtra,West,Electronics,Laptop,10,72351,48096,1159,UPI,24255,2024,1
+1355,2024-12-17,Pooja,Mumbai,Maharashtra,West,Office,Keyboard,10,78455,46478,36,Cash,31977,2024,12
+1356,2023-09-02,Vivek,Chennai,Tamil Nadu,South,Furniture,Table,1,5052,3238,2140,Card,1814,2023,9
+1357,2023-07-03,Sneha,Mumbai,Maharashtra,West,Electronics,Monitor,7,39996,29737,663,UPI,10259,2023,7
+1358,2024-01-26,Pooja,Indore,MP,Central,Furniture,Sofa,7,20597,13648,127,Net Banking,6949,2024,1
+1359,2023-05-24,Arjun,Delhi,Delhi,North,Electronics,Monitor,4,34708,21084,230,Net Banking,13624,2023,5
+1360,2023-12-29,Aman,Jaipur,Rajasthan,North,Office,Mouse,2,19965,12096,1518,Net Banking,7869,2023,12
+1361,2023-06-08,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,2,6494,4567,499,Cash,1927,2023,6
+1362,2023-11-22,Vivek,Delhi,Delhi,North,Office,Keyboard,6,44580,38286,1966,Net Banking,6294,2023,11
+1363,2024-03-17,Rahul,Jaipur,Rajasthan,North,Furniture,Chair,3,38809,25125,101,Card,13684,2024,3
+1364,2023-01-14,Arjun,Delhi,Delhi,North,Furniture,Chair,2,49538,37646,2097,Card,11892,2023,1
+1365,2023-02-14,Neha,Jaipur,Rajasthan,North,Electronics,Monitor,6,9048,6376,2358,UPI,2672,2023,2
+1366,2024-09-27,Rohan,Mumbai,Maharashtra,West,Furniture,Table,9,47178,40107,2697,Cash,7071,2024,9
+1367,2023-03-12,Rohan,Delhi,Delhi,North,Furniture,Table,1,18942,13025,2740,Cash,5917,2023,3
+1368,2023-02-22,Karan,Delhi,Delhi,North,Office,Mouse,4,55051,45011,1273,Card,10040,2023,2
+1369,2024-05-10,Rahul,Indore,MP,Central,Office,Keyboard,10,64821,45873,1281,Card,18948,2024,5
+1370,2024-11-14,Karan,Delhi,Delhi,North,Furniture,Sofa,1,49732,29683,83,Cash,20049,2024,11
+1371,2024-08-25,Neha,Indore,MP,Central,Electronics,Laptop,1,33305,19839,2933,UPI,13466,2024,8
+1372,2024-02-13,Pooja,Mumbai,Maharashtra,West,Office,Notebook,5,48971,42598,905,UPI,6373,2024,2
+1373,2024-10-02,Vivek,Indore,MP,Central,Furniture,Sofa,8,48819,41176,2683,Cash,7643,2024,10
+1374,2023-12-19,Aman,Indore,MP,Central,Furniture,Chair,3,6657,4586,396,Net Banking,2071,2023,12
+1375,2023-11-19,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,9,53330,38466,2131,Net Banking,14864,2023,11
+1376,2024-04-27,Karan,Jaipur,Rajasthan,North,Office,Keyboard,2,63274,46139,2511,Cash,17135,2024,4
+1377,2023-04-03,Karan,Indore,MP,Central,Furniture,Table,9,7432,4580,655,Cash,2852,2023,4
+1378,2024-06-24,Arjun,Jaipur,Rajasthan,North,Furniture,Sofa,1,45445,29592,176,Net Banking,15853,2024,6
+1379,2024-02-28,Pooja,Indore,MP,Central,Furniture,Sofa,9,80710,48079,2506,Net Banking,32631,2024,2
+1380,2023-05-27,Pooja,Jaipur,Rajasthan,North,Electronics,Monitor,7,28393,23227,1813,Card,5166,2023,5
+1381,2024-06-22,Pooja,Delhi,Delhi,North,Office,Notebook,4,55792,41841,2193,Cash,13951,2024,6
+1382,2024-12-21,Sneha,Indore,MP,Central,Electronics,Laptop,10,32137,20224,1702,Cash,11913,2024,12
+1383,2023-08-03,Priya,Indore,MP,Central,Office,Mouse,3,58827,34905,56,Card,23922,2023,8
+1384,2024-05-20,Rahul,Indore,MP,Central,Office,Notebook,9,35035,20925,52,Net Banking,14110,2024,5
+1385,2024-01-09,Vivek,Chennai,Tamil Nadu,South,Furniture,Table,5,35032,22806,2034,Card,12226,2024,1
+1386,2023-11-02,Aman,Mumbai,Maharashtra,West,Office,Keyboard,7,27492,16901,2494,Card,10591,2023,11
+1387,2024-05-27,Rahul,Mumbai,Maharashtra,West,Electronics,Mobile,3,48374,39677,1942,UPI,8697,2024,5
+1388,2023-06-04,Priya,Chennai,Tamil Nadu,South,Office,Notebook,9,40257,27918,2042,Cash,12339,2023,6
+1389,2024-09-30,Rahul,Mumbai,Maharashtra,West,Furniture,Chair,5,42560,32360,1144,Card,10200,2024,9
+1390,2024-01-18,Rohan,Delhi,Delhi,North,Office,Notebook,2,10786,8020,1760,Card,2766,2024,1
+1391,2024-02-09,Arjun,Chennai,Tamil Nadu,South,Electronics,Laptop,6,23236,14653,1721,Card,8583,2024,2
+1392,2023-04-27,Neha,Delhi,Delhi,North,Electronics,Laptop,1,48061,35923,689,UPI,12138,2023,4
+1393,2024-01-10,Aman,Mumbai,Maharashtra,West,Electronics,Mobile,5,5107,3503,602,Cash,1604,2024,1
+1394,2023-11-07,Sneha,Chennai,Tamil Nadu,South,Electronics,Mobile,5,71532,46542,1514,Cash,24990,2023,11
+1395,2023-06-17,Arjun,Mumbai,Maharashtra,West,Furniture,Chair,9,1815,1418,2720,Card,397,2023,6
+1396,2024-11-24,Rahul,Jaipur,Rajasthan,North,Office,Mouse,8,37842,23864,2634,UPI,13978,2024,11
+1397,2023-10-09,Aman,Delhi,Delhi,North,Furniture,Chair,2,5192,3168,1818,Cash,2024,2023,10
+1398,2024-10-16,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,10,37595,32307,1925,Cash,5288,2024,10
+1399,2024-12-13,Neha,Chennai,Tamil Nadu,South,Electronics,Laptop,9,59856,37624,930,Net Banking,22232,2024,12
+1400,2024-08-14,Neha,Mumbai,Maharashtra,West,Electronics,Monitor,9,7063,5576,2043,Card,1487,2024,8
+1401,2023-08-09,Priya,Indore,MP,Central,Furniture,Table,3,44132,33449,2904,UPI,10683,2023,8
+1402,2024-07-25,Karan,Delhi,Delhi,North,Furniture,Chair,6,14240,12233,2862,Card,2007,2024,7
+1403,2024-09-24,Arjun,Mumbai,Maharashtra,West,Furniture,Chair,7,9028,7608,83,UPI,1420,2024,9
+1404,2024-11-08,Rahul,Indore,MP,Central,Office,Mouse,6,12753,7788,268,Cash,4965,2024,11
+1405,2023-02-09,Vivek,Chennai,Tamil Nadu,South,Electronics,Mobile,1,43991,28984,11,Card,15007,2023,2
+1406,2023-01-31,Priya,Chennai,Tamil Nadu,South,Office,Keyboard,3,58579,45601,2709,Card,12978,2023,1
+1407,2024-09-15,Aman,Jaipur,Rajasthan,North,Furniture,Chair,6,37369,24269,1056,Cash,13100,2024,9
+1408,2023-07-30,Pooja,Indore,MP,Central,Electronics,Laptop,3,43450,29239,1508,Cash,14211,2023,7
+1409,2023-03-31,Neha,Delhi,Delhi,North,Electronics,Mobile,9,33404,22802,351,Net Banking,10602,2023,3
+1410,2024-09-20,Neha,Chennai,Tamil Nadu,South,Furniture,Table,9,18717,11885,2743,Net Banking,6832,2024,9
+1411,2024-02-09,Pooja,Indore,MP,Central,Furniture,Chair,3,32200,26690,448,UPI,5510,2024,2
+1412,2024-09-11,Priya,Chennai,Tamil Nadu,South,Office,Mouse,6,35840,24413,1323,Cash,11427,2024,9
+1413,2023-08-06,Vivek,Mumbai,Maharashtra,West,Electronics,Laptop,9,11856,10520,468,Cash,1336,2023,8
+1414,2023-09-15,Karan,Jaipur,Rajasthan,North,Furniture,Sofa,7,14391,10513,745,Net Banking,3878,2023,9
+1415,2024-10-05,Arjun,Chennai,Tamil Nadu,South,Furniture,Sofa,4,6869,4425,2041,Net Banking,2444,2024,10
+1416,2023-12-30,Arjun,Chennai,Tamil Nadu,South,Electronics,Mobile,4,79950,49497,984,Cash,30453,2023,12
+1417,2024-11-26,Neha,Jaipur,Rajasthan,North,Furniture,Table,8,50801,35322,311,Net Banking,15479,2024,11
+1418,2024-06-18,Sneha,Jaipur,Rajasthan,North,Electronics,Mobile,1,5047,3953,2100,Card,1094,2024,6
+1419,2024-01-21,Rohan,Indore,MP,Central,Office,Keyboard,4,49890,35171,960,UPI,14719,2024,1
+1420,2023-09-28,Pooja,Mumbai,Maharashtra,West,Office,Mouse,9,73791,44631,2231,UPI,29160,2023,9
+1421,2024-07-15,Arjun,Jaipur,Rajasthan,North,Furniture,Sofa,2,65315,43104,2259,UPI,22211,2024,7
+1422,2023-02-03,Priya,Chennai,Tamil Nadu,South,Electronics,Monitor,6,15958,11071,705,Card,4887,2023,2
+1423,2024-06-24,Neha,Mumbai,Maharashtra,West,Furniture,Sofa,1,50468,40115,2208,UPI,10353,2024,6
+1424,2023-09-17,Neha,Indore,MP,Central,Electronics,Mobile,1,11109,9578,2775,Cash,1531,2023,9
+1425,2024-08-05,Neha,Chennai,Tamil Nadu,South,Furniture,Sofa,10,22617,13824,2290,UPI,8793,2024,8
+1426,2024-05-17,Rahul,Chennai,Tamil Nadu,South,Office,Notebook,9,5779,3545,22,Card,2234,2024,5
+1427,2023-12-20,Aman,Mumbai,Maharashtra,West,Furniture,Table,7,42960,32513,873,UPI,10447,2023,12
+1428,2024-03-01,Rahul,Chennai,Tamil Nadu,South,Furniture,Sofa,3,29057,18327,1099,UPI,10730,2024,3
+1429,2023-02-07,Priya,Chennai,Tamil Nadu,South,Electronics,Monitor,6,11897,8345,1701,Cash,3552,2023,2
+1430,2024-01-06,Neha,Delhi,Delhi,North,Office,Notebook,6,60978,49836,158,Net Banking,11142,2024,1
+1431,2023-02-21,Karan,Delhi,Delhi,North,Office,Keyboard,5,11102,6838,2109,Net Banking,4264,2023,2
+1432,2024-08-27,Priya,Mumbai,Maharashtra,West,Office,Keyboard,10,64132,47030,2854,Card,17102,2024,8
+1433,2024-03-02,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,2,14852,9890,956,Net Banking,4962,2024,3
+1434,2024-02-14,Aman,Mumbai,Maharashtra,West,Electronics,Monitor,5,64536,38483,1067,Card,26053,2024,2
+1435,2023-01-14,Aman,Mumbai,Maharashtra,West,Furniture,Chair,3,32760,19302,1587,Net Banking,13458,2023,1
+1436,2023-01-14,Karan,Delhi,Delhi,North,Office,Mouse,8,51414,32887,1077,Net Banking,18527,2023,1
+1437,2023-09-20,Sneha,Jaipur,Rajasthan,North,Furniture,Table,6,40258,24477,555,Net Banking,15781,2023,9
+1438,2024-05-17,Rahul,Delhi,Delhi,North,Office,Mouse,4,60772,38342,2840,Card,22430,2024,5
+1439,2023-10-12,Neha,Indore,MP,Central,Office,Mouse,9,58002,40516,544,Cash,17486,2023,10
+1440,2023-08-20,Neha,Chennai,Tamil Nadu,South,Electronics,Laptop,1,53605,41178,1375,Cash,12427,2023,8
+1441,2024-11-30,Pooja,Jaipur,Rajasthan,North,Office,Keyboard,5,42739,29652,1617,UPI,13087,2024,11
+1442,2023-02-20,Aman,Delhi,Delhi,North,Office,Mouse,1,61434,36409,1497,UPI,25025,2023,2
+1443,2024-09-21,Priya,Mumbai,Maharashtra,West,Electronics,Mobile,3,52917,44353,2951,UPI,8564,2024,9
+1444,2024-12-21,Aman,Indore,MP,Central,Electronics,Mobile,6,22872,20142,2538,Card,2730,2024,12
+1445,2024-01-26,Vivek,Indore,MP,Central,Electronics,Laptop,7,23910,20558,2756,UPI,3352,2024,1
+1446,2024-07-06,Pooja,Mumbai,Maharashtra,West,Furniture,Table,7,54301,36701,1106,Cash,17600,2024,7
+1447,2023-02-23,Rahul,Mumbai,Maharashtra,West,Electronics,Mobile,2,29790,23400,2376,Cash,6390,2023,2
+1448,2023-06-19,Sneha,Indore,MP,Central,Office,Mouse,7,62132,42981,787,Card,19151,2023,6
+1449,2023-08-26,Priya,Indore,MP,Central,Furniture,Table,9,17527,11255,2355,UPI,6272,2023,8
+1450,2023-08-15,Vivek,Indore,MP,Central,Electronics,Monitor,8,53423,39877,1866,UPI,13546,2023,8
+1451,2023-06-20,Aman,Mumbai,Maharashtra,West,Electronics,Monitor,2,60500,35592,882,Card,24908,2023,6
+1452,2024-05-23,Aman,Delhi,Delhi,North,Furniture,Chair,4,65546,41501,384,Cash,24045,2024,5
+1453,2023-02-06,Rahul,Jaipur,Rajasthan,North,Furniture,Chair,3,58291,34562,98,UPI,23729,2023,2
+1454,2024-10-26,Vivek,Delhi,Delhi,North,Furniture,Table,10,5965,4708,1926,Net Banking,1257,2024,10
+1455,2023-07-09,Arjun,Mumbai,Maharashtra,West,Electronics,Mobile,5,56073,40258,800,Net Banking,15815,2023,7
+1456,2023-04-19,Rahul,Mumbai,Maharashtra,West,Electronics,Monitor,7,52019,33959,1397,UPI,18060,2023,4
+1457,2024-06-02,Aman,Jaipur,Rajasthan,North,Furniture,Table,4,7529,6113,943,UPI,1416,2024,6
+1458,2024-08-05,Karan,Jaipur,Rajasthan,North,Electronics,Monitor,3,57484,44772,273,Net Banking,12712,2024,8
+1459,2023-07-23,Neha,Mumbai,Maharashtra,West,Furniture,Sofa,9,56659,34770,486,Card,21889,2023,7
+1460,2023-05-20,Rahul,Mumbai,Maharashtra,West,Electronics,Mobile,2,21239,16243,2680,Net Banking,4996,2023,5
+1461,2024-07-17,Pooja,Jaipur,Rajasthan,North,Electronics,Mobile,1,12762,8658,1326,Cash,4104,2024,7
+1462,2024-12-10,Sneha,Jaipur,Rajasthan,North,Office,Mouse,4,68499,42594,44,Net Banking,25905,2024,12
+1463,2023-05-10,Priya,Indore,MP,Central,Furniture,Table,1,38985,29983,806,Card,9002,2023,5
+1464,2024-08-30,Rahul,Chennai,Tamil Nadu,South,Electronics,Laptop,5,35244,31627,777,Card,3617,2024,8
+1465,2023-08-12,Arjun,Chennai,Tamil Nadu,South,Office,Mouse,8,17340,14216,2900,UPI,3124,2023,8
+1466,2024-07-13,Vivek,Delhi,Delhi,North,Furniture,Chair,5,66700,41259,399,Cash,25441,2024,7
+1467,2023-11-13,Karan,Indore,MP,Central,Furniture,Table,9,3811,3373,1642,Card,438,2023,11
+1468,2024-05-16,Vivek,Mumbai,Maharashtra,West,Electronics,Laptop,7,29358,26280,934,UPI,3078,2024,5
+1469,2024-12-06,Sneha,Mumbai,Maharashtra,West,Electronics,Laptop,8,8537,5751,199,Cash,2786,2024,12
+1470,2023-11-06,Pooja,Chennai,Tamil Nadu,South,Electronics,Laptop,2,38179,22905,2687,Cash,15274,2023,11
+1471,2024-10-13,Karan,Indore,MP,Central,Electronics,Laptop,8,11142,8601,690,UPI,2541,2024,10
+1472,2023-01-28,Rohan,Jaipur,Rajasthan,North,Office,Mouse,6,42328,25232,427,Card,17096,2023,1
+1473,2024-06-02,Sneha,Jaipur,Rajasthan,North,Furniture,Sofa,7,34656,21799,455,UPI,12857,2024,6
+1474,2024-01-21,Neha,Delhi,Delhi,North,Electronics,Laptop,4,18053,13788,761,Net Banking,4265,2024,1
+1475,2024-09-14,Sneha,Delhi,Delhi,North,Office,Mouse,6,30698,19070,102,Net Banking,11628,2024,9
+1476,2023-11-29,Sneha,Mumbai,Maharashtra,West,Electronics,Monitor,5,6880,5071,1682,Cash,1809,2023,11
+1477,2023-10-16,Karan,Chennai,Tamil Nadu,South,Furniture,Sofa,7,46340,31987,2539,Net Banking,14353,2023,10
+1478,2024-04-16,Sneha,Jaipur,Rajasthan,North,Furniture,Table,1,47652,30092,2702,Cash,17560,2024,4
+1479,2024-01-29,Rohan,Jaipur,Rajasthan,North,Furniture,Table,3,47852,40447,2884,UPI,7405,2024,1
+1480,2024-10-16,Vivek,Delhi,Delhi,North,Electronics,Monitor,3,30798,19852,2258,Card,10946,2024,10
+1481,2024-03-10,Aman,Jaipur,Rajasthan,North,Office,Notebook,1,53164,38470,1652,Card,14694,2024,3
+1482,2024-08-06,Rahul,Delhi,Delhi,North,Office,Notebook,9,54154,47067,213,Cash,7087,2024,8
+1483,2024-08-15,Neha,Indore,MP,Central,Electronics,Monitor,7,32469,20481,1088,Card,11988,2024,8
+1484,2023-04-04,Pooja,Mumbai,Maharashtra,West,Office,Mouse,5,4630,3348,1557,Card,1282,2023,4
+1485,2023-01-12,Priya,Jaipur,Rajasthan,North,Furniture,Chair,6,31230,23006,2334,Net Banking,8224,2023,1
+1486,2023-03-07,Rahul,Delhi,Delhi,North,Office,Notebook,7,18582,14260,2193,Cash,4322,2023,3
+1487,2023-03-26,Rahul,Indore,MP,Central,Furniture,Sofa,1,55993,35958,1704,Net Banking,20035,2023,3
+1488,2023-10-21,Neha,Mumbai,Maharashtra,West,Furniture,Chair,6,7185,5023,2360,Cash,2162,2023,10
+1489,2024-11-19,Rohan,Jaipur,Rajasthan,North,Electronics,Laptop,4,72255,46369,1696,Cash,25886,2024,11
+1490,2024-02-04,Rahul,Mumbai,Maharashtra,West,Furniture,Sofa,6,30866,18722,48,Card,12144,2024,2
+1491,2024-11-10,Neha,Delhi,Delhi,North,Furniture,Chair,7,38360,23954,1643,Card,14406,2024,11
+1492,2023-02-09,Rohan,Delhi,Delhi,North,Furniture,Table,3,59874,47406,2316,UPI,12468,2023,2
+1493,2023-04-19,Priya,Jaipur,Rajasthan,North,Furniture,Table,8,18560,11715,585,Cash,6845,2023,4
+1494,2024-03-29,Neha,Mumbai,Maharashtra,West,Furniture,Table,10,58522,48165,1202,Card,10357,2024,3
+1495,2024-03-14,Pooja,Mumbai,Maharashtra,West,Furniture,Sofa,2,25567,17989,399,UPI,7578,2024,3
+1496,2024-11-02,Rohan,Mumbai,Maharashtra,West,Electronics,Monitor,2,32446,27729,284,Net Banking,4717,2024,11
+1497,2023-07-25,Karan,Indore,MP,Central,Electronics,Mobile,2,16063,11999,1385,Cash,4064,2023,7
+1498,2023-10-12,Rohan,Delhi,Delhi,North,Office,Keyboard,8,1605,1114,2954,UPI,491,2023,10
+1499,2023-03-10,Pooja,Chennai,Tamil Nadu,South,Electronics,Monitor,5,82517,49020,2228,Card,33497,2023,3
+1500,2023-05-28,Sneha,Jaipur,Rajasthan,North,Electronics,Mobile,7,35479,22628,800,Cash,12851,2023,5
+1501,2023-02-21,Aman,Mumbai,Maharashtra,West,Furniture,Chair,7,8575,7595,2184,Net Banking,980,2023,2
+1502,2023-02-17,Sneha,Delhi,Delhi,North,Electronics,Monitor,10,13433,10719,1114,Card,2714,2023,2
+1503,2023-11-13,Karan,Delhi,Delhi,North,Office,Mouse,9,29905,18953,2140,Net Banking,10952,2023,11
+1504,2024-05-27,Neha,Jaipur,Rajasthan,North,Furniture,Chair,3,70634,48556,257,Net Banking,22078,2024,5
+1505,2024-06-07,Priya,Delhi,Delhi,North,Furniture,Chair,1,57276,38551,391,UPI,18725,2024,6
+1506,2023-06-29,Priya,Mumbai,Maharashtra,West,Office,Mouse,9,32302,25139,2132,Cash,7163,2023,6
+1507,2023-08-31,Rahul,Indore,MP,Central,Electronics,Laptop,7,27095,19081,1940,Cash,8014,2023,8
+1508,2023-06-06,Pooja,Indore,MP,Central,Furniture,Sofa,4,45995,39587,1679,UPI,6408,2023,6
+1509,2023-07-05,Karan,Jaipur,Rajasthan,North,Office,Mouse,10,53968,38301,2877,Cash,15667,2023,7
+1510,2023-08-17,Vivek,Mumbai,Maharashtra,West,Furniture,Chair,4,18217,13223,1118,UPI,4994,2023,8
+1511,2024-02-25,Rahul,Jaipur,Rajasthan,North,Furniture,Sofa,4,10473,7944,2547,Net Banking,2529,2024,2
+1512,2023-10-03,Sneha,Jaipur,Rajasthan,North,Electronics,Laptop,3,29716,22747,1489,UPI,6969,2023,10
+1513,2024-07-21,Priya,Delhi,Delhi,North,Furniture,Sofa,5,60304,48787,2639,UPI,11517,2024,7
+1514,2023-06-02,Rahul,Delhi,Delhi,North,Furniture,Chair,8,42499,31835,2171,Net Banking,10664,2023,6
+1515,2023-03-31,Arjun,Delhi,Delhi,North,Furniture,Sofa,10,27881,24384,1914,UPI,3497,2023,3
+1516,2023-04-12,Vivek,Jaipur,Rajasthan,North,Office,Notebook,9,12916,11166,1617,UPI,1750,2023,4
+1517,2023-04-30,Sneha,Mumbai,Maharashtra,West,Furniture,Chair,3,40058,28669,2845,UPI,11389,2023,4
+1518,2023-11-06,Aman,Mumbai,Maharashtra,West,Electronics,Laptop,10,47471,38080,2810,Card,9391,2023,11
+1519,2023-02-06,Pooja,Jaipur,Rajasthan,North,Furniture,Table,6,47706,40885,2814,UPI,6821,2023,2
+1520,2023-08-30,Rahul,Jaipur,Rajasthan,North,Furniture,Chair,6,58199,43675,2282,Net Banking,14524,2023,8
+1521,2024-06-18,Aman,Mumbai,Maharashtra,West,Office,Keyboard,9,47175,33736,1000,UPI,13439,2024,6
+1522,2023-02-11,Aman,Chennai,Tamil Nadu,South,Office,Notebook,10,45842,28266,2946,Card,17576,2023,2
+1523,2024-11-07,Arjun,Mumbai,Maharashtra,West,Office,Notebook,2,50350,42371,2738,Card,7979,2024,11
+1524,2023-09-19,Rahul,Chennai,Tamil Nadu,South,Electronics,Monitor,1,12117,8000,883,Net Banking,4117,2023,9
+1525,2023-08-04,Priya,Delhi,Delhi,North,Office,Keyboard,8,55285,35550,1012,Cash,19735,2023,8
+1526,2024-11-19,Sneha,Chennai,Tamil Nadu,South,Office,Mouse,7,10820,7644,2078,Net Banking,3176,2024,11
+1527,2023-12-10,Rohan,Chennai,Tamil Nadu,South,Office,Notebook,5,50855,36174,1252,Card,14681,2023,12
+1528,2023-12-08,Rahul,Indore,MP,Central,Furniture,Chair,9,59294,49219,1390,Card,10075,2023,12
+1529,2024-04-22,Aman,Delhi,Delhi,North,Electronics,Monitor,7,8946,5673,2291,Card,3273,2024,4
+1530,2023-05-23,Karan,Delhi,Delhi,North,Office,Keyboard,7,24400,16190,1269,Net Banking,8210,2023,5
+1531,2023-10-11,Arjun,Indore,MP,Central,Electronics,Mobile,8,31234,25422,1707,Card,5812,2023,10
+1532,2023-09-14,Neha,Delhi,Delhi,North,Electronics,Mobile,3,20820,16065,747,Net Banking,4755,2023,9
+1533,2024-12-29,Aman,Jaipur,Rajasthan,North,Electronics,Mobile,4,4595,2956,1079,Cash,1639,2024,12
+1534,2023-02-25,Arjun,Indore,MP,Central,Furniture,Table,4,7031,6171,1123,Card,860,2023,2
+1535,2023-11-16,Priya,Chennai,Tamil Nadu,South,Electronics,Mobile,4,17555,13762,1712,UPI,3793,2023,11
+1536,2024-03-26,Priya,Jaipur,Rajasthan,North,Office,Notebook,4,62008,43747,1281,Cash,18261,2024,3
+1537,2024-11-16,Vivek,Jaipur,Rajasthan,North,Electronics,Laptop,3,48242,41847,2559,Net Banking,6395,2024,11
+1538,2023-02-11,Rohan,Mumbai,Maharashtra,West,Office,Notebook,6,71653,45511,1985,Cash,26142,2023,2
+1539,2023-04-20,Karan,Chennai,Tamil Nadu,South,Furniture,Chair,4,30595,23245,1095,Cash,7350,2023,4
+1540,2024-06-15,Aman,Delhi,Delhi,North,Electronics,Laptop,9,51214,34401,2535,Card,16813,2024,6
+1541,2024-09-25,Arjun,Delhi,Delhi,North,Electronics,Mobile,6,53184,33197,1295,Net Banking,19987,2024,9
+1542,2023-11-24,Neha,Jaipur,Rajasthan,North,Electronics,Mobile,1,10444,6663,15,Card,3781,2023,11
+1543,2024-05-14,Aman,Chennai,Tamil Nadu,South,Electronics,Mobile,1,63517,43615,1881,UPI,19902,2024,5
+1544,2024-07-22,Rahul,Indore,MP,Central,Furniture,Chair,8,21440,15776,2013,Net Banking,5664,2024,7
+1545,2024-11-01,Arjun,Indore,MP,Central,Office,Keyboard,6,57717,47328,2025,UPI,10389,2024,11
+1546,2024-03-13,Rahul,Delhi,Delhi,North,Furniture,Table,7,16888,13663,611,Card,3225,2024,3
+1547,2023-09-28,Sneha,Chennai,Tamil Nadu,South,Furniture,Sofa,5,27535,19350,753,UPI,8185,2023,9
+1548,2023-01-07,Pooja,Indore,MP,Central,Office,Keyboard,1,2600,2084,2165,Net Banking,516,2023,1
+1549,2023-07-26,Rohan,Chennai,Tamil Nadu,South,Office,Mouse,9,44937,26839,557,Net Banking,18098,2023,7
+1550,2024-11-14,Pooja,Indore,MP,Central,Office,Notebook,8,61544,45543,1821,UPI,16001,2024,11
+1551,2023-06-10,Rohan,Indore,MP,Central,Furniture,Sofa,3,34131,28543,1698,Card,5588,2023,6
+1552,2024-02-09,Neha,Delhi,Delhi,North,Electronics,Monitor,3,31100,27294,715,Net Banking,3806,2024,2
+1553,2024-01-25,Aman,Jaipur,Rajasthan,North,Office,Notebook,6,20073,17968,1479,Cash,2105,2024,1
+1554,2023-03-16,Aman,Delhi,Delhi,North,Electronics,Laptop,7,55722,36307,2926,Card,19415,2023,3
+1555,2024-03-15,Arjun,Chennai,Tamil Nadu,South,Furniture,Chair,4,18416,11419,2040,UPI,6997,2024,3
+1556,2023-02-01,Rohan,Chennai,Tamil Nadu,South,Electronics,Laptop,6,63967,46282,1903,UPI,17685,2023,2
+1557,2024-03-27,Arjun,Chennai,Tamil Nadu,South,Furniture,Sofa,9,6203,4121,817,Card,2082,2024,3
+1558,2023-09-21,Pooja,Indore,MP,Central,Office,Mouse,6,63030,38763,354,Card,24267,2023,9
+1559,2023-07-26,Karan,Mumbai,Maharashtra,West,Office,Notebook,2,52271,40162,1065,Card,12109,2023,7
+1560,2023-01-19,Priya,Jaipur,Rajasthan,North,Furniture,Chair,4,63513,49895,1191,Net Banking,13618,2023,1
+1561,2024-03-08,Sneha,Jaipur,Rajasthan,North,Electronics,Monitor,1,51492,41401,1655,Cash,10091,2024,3
+1562,2024-07-13,Sneha,Delhi,Delhi,North,Electronics,Mobile,5,21160,13065,887,Card,8095,2024,7
+1563,2023-03-06,Arjun,Indore,MP,Central,Office,Mouse,2,32209,26535,2520,Cash,5674,2023,3
+1564,2023-09-09,Vivek,Jaipur,Rajasthan,North,Office,Notebook,3,33229,23924,2015,Cash,9305,2023,9
+1565,2023-01-20,Aman,Chennai,Tamil Nadu,South,Electronics,Monitor,8,38319,34051,2346,Net Banking,4268,2023,1
+1566,2023-02-17,Arjun,Indore,MP,Central,Furniture,Sofa,2,61890,49472,2427,Cash,12418,2023,2
+1567,2024-10-01,Rohan,Jaipur,Rajasthan,North,Furniture,Table,1,55921,41858,740,Net Banking,14063,2024,10
+1568,2023-10-22,Arjun,Delhi,Delhi,North,Furniture,Sofa,1,58689,34792,2105,UPI,23897,2023,10
+1569,2023-07-13,Sneha,Chennai,Tamil Nadu,South,Furniture,Table,5,31109,26441,1160,UPI,4668,2023,7
+1570,2024-09-11,Neha,Jaipur,Rajasthan,North,Electronics,Mobile,4,19645,12006,1980,Cash,7639,2024,9
+1571,2023-04-06,Aman,Indore,MP,Central,Furniture,Chair,3,2883,1969,500,Cash,914,2023,4
+1572,2023-07-23,Rohan,Chennai,Tamil Nadu,South,Office,Notebook,6,27397,19464,1863,UPI,7933,2023,7
+1573,2023-01-01,Neha,Mumbai,Maharashtra,West,Electronics,Monitor,10,13551,9493,848,Card,4058,2023,1
+1574,2024-11-02,Neha,Indore,MP,Central,Furniture,Sofa,1,74598,47961,705,Net Banking,26637,2024,11
+1575,2024-07-05,Vivek,Jaipur,Rajasthan,North,Furniture,Chair,10,15752,12201,2301,Cash,3551,2024,7
+1576,2024-01-09,Arjun,Delhi,Delhi,North,Electronics,Laptop,8,68945,45628,1604,Card,23317,2024,1
+1577,2023-10-14,Vivek,Indore,MP,Central,Furniture,Chair,8,41397,26216,1088,UPI,15181,2023,10
+1578,2024-11-11,Aman,Mumbai,Maharashtra,West,Electronics,Laptop,3,35322,29266,1663,Card,6056,2024,11
+1579,2023-06-23,Arjun,Chennai,Tamil Nadu,South,Electronics,Laptop,4,8144,5195,2689,UPI,2949,2023,6
+1580,2024-11-25,Neha,Chennai,Tamil Nadu,South,Furniture,Chair,2,18838,11142,2974,Cash,7696,2024,11
+1581,2023-08-18,Karan,Chennai,Tamil Nadu,South,Office,Mouse,1,46432,29443,296,UPI,16989,2023,8
+1582,2023-11-28,Neha,Mumbai,Maharashtra,West,Office,Notebook,7,52138,37786,2227,Card,14352,2023,11
+1583,2024-02-27,Vivek,Jaipur,Rajasthan,North,Office,Keyboard,10,58965,38928,196,Cash,20037,2024,2
+1584,2023-09-10,Neha,Chennai,Tamil Nadu,South,Electronics,Laptop,7,26366,18429,2378,UPI,7937,2023,9
+1585,2023-06-28,Pooja,Indore,MP,Central,Electronics,Monitor,7,81178,47948,1550,Net Banking,33230,2023,6
+1586,2024-05-08,Arjun,Delhi,Delhi,North,Furniture,Table,7,69114,40983,2414,Card,28131,2024,5
+1587,2024-11-09,Priya,Jaipur,Rajasthan,North,Office,Notebook,7,16159,14168,293,Cash,1991,2024,11
+1588,2024-10-15,Aman,Chennai,Tamil Nadu,South,Electronics,Mobile,1,56600,35460,2587,Cash,21140,2024,10
+1589,2024-01-30,Vivek,Indore,MP,Central,Furniture,Table,4,26062,21627,869,Cash,4435,2024,1
+1590,2023-08-18,Sneha,Jaipur,Rajasthan,North,Furniture,Sofa,1,42429,32472,1376,UPI,9957,2023,8
+1591,2024-07-24,Neha,Indore,MP,Central,Electronics,Laptop,2,36517,30671,586,Net Banking,5846,2024,7
+1592,2024-05-28,Arjun,Jaipur,Rajasthan,North,Office,Mouse,1,25964,19528,167,Cash,6436,2024,5
+1593,2023-07-11,Karan,Chennai,Tamil Nadu,South,Electronics,Laptop,3,66416,40532,346,Net Banking,25884,2023,7
+1594,2023-10-16,Rahul,Jaipur,Rajasthan,North,Furniture,Table,5,23064,15629,2032,Net Banking,7435,2023,10
+1595,2024-10-29,Karan,Chennai,Tamil Nadu,South,Electronics,Mobile,7,19794,12092,2414,UPI,7702,2024,10
+1596,2024-10-31,Aman,Delhi,Delhi,North,Office,Keyboard,7,55218,42310,361,UPI,12908,2024,10
+1597,2024-01-18,Sneha,Chennai,Tamil Nadu,South,Office,Mouse,1,5607,4343,1046,UPI,1264,2024,1
+1598,2023-09-03,Priya,Jaipur,Rajasthan,North,Electronics,Mobile,8,62287,41492,1685,UPI,20795,2023,9
+1599,2024-12-29,Rahul,Jaipur,Rajasthan,North,Electronics,Mobile,10,25275,21097,308,Card,4178,2024,12
+1600,2023-07-22,Rahul,Jaipur,Rajasthan,North,Office,Mouse,2,4705,3556,2476,UPI,1149,2023,7
+1601,2023-01-08,Arjun,Chennai,Tamil Nadu,South,Office,Keyboard,2,5729,4166,730,Cash,1563,2023,1
+1602,2023-09-24,Rahul,Jaipur,Rajasthan,North,Furniture,Table,7,59480,39915,843,Net Banking,19565,2023,9
+1603,2023-02-04,Pooja,Chennai,Tamil Nadu,South,Office,Keyboard,6,18152,13735,2577,UPI,4417,2023,2
+1604,2023-07-29,Vivek,Chennai,Tamil Nadu,South,Electronics,Monitor,2,40519,33047,905,Card,7472,2023,7
+1605,2024-05-06,Karan,Mumbai,Maharashtra,West,Office,Notebook,7,51094,30769,154,Net Banking,20325,2024,5
+1606,2024-05-16,Pooja,Indore,MP,Central,Office,Mouse,6,3195,2250,2321,Cash,945,2024,5
+1607,2024-01-18,Aman,Mumbai,Maharashtra,West,Electronics,Monitor,10,55954,45250,421,Card,10704,2024,1
+1608,2023-01-20,Karan,Indore,MP,Central,Furniture,Table,2,37982,28695,2567,Net Banking,9287,2023,1
+1609,2024-03-09,Rohan,Jaipur,Rajasthan,North,Furniture,Chair,3,38154,34194,2351,Cash,3960,2024,3
+1610,2024-08-30,Aman,Delhi,Delhi,North,Electronics,Laptop,10,31570,18863,169,Net Banking,12707,2024,8
+1611,2024-04-03,Neha,Chennai,Tamil Nadu,South,Furniture,Table,2,17590,11097,2522,Card,6493,2024,4
+1612,2024-08-26,Karan,Indore,MP,Central,Electronics,Mobile,1,7468,5067,2973,Net Banking,2401,2024,8
+1613,2024-01-31,Priya,Chennai,Tamil Nadu,South,Electronics,Laptop,5,55559,37763,2973,Card,17796,2024,1
+1614,2024-04-10,Karan,Delhi,Delhi,North,Office,Mouse,6,16831,12545,2515,UPI,4286,2024,4
+1615,2024-10-22,Karan,Chennai,Tamil Nadu,South,Office,Keyboard,4,17964,13601,711,Cash,4363,2024,10
+1616,2023-11-22,Rahul,Chennai,Tamil Nadu,South,Furniture,Table,10,17026,15440,1879,Card,1586,2023,11
+1617,2023-11-04,Aman,Delhi,Delhi,North,Furniture,Sofa,4,6894,5173,2615,Card,1721,2023,11
+1618,2023-03-21,Arjun,Mumbai,Maharashtra,West,Electronics,Laptop,6,45823,38976,960,UPI,6847,2023,3
+1619,2023-04-18,Sneha,Chennai,Tamil Nadu,South,Electronics,Laptop,7,67103,48501,917,UPI,18602,2023,4
+1620,2023-06-20,Vivek,Jaipur,Rajasthan,North,Electronics,Monitor,8,19348,14350,1279,Card,4998,2023,6
+1621,2024-10-02,Rahul,Jaipur,Rajasthan,North,Furniture,Chair,10,46144,29146,1657,Cash,16998,2024,10
+1622,2024-04-14,Vivek,Indore,MP,Central,Electronics,Laptop,10,1280,1016,7,Net Banking,264,2024,4
+1623,2024-01-20,Arjun,Mumbai,Maharashtra,West,Office,Keyboard,1,19008,14277,2261,Cash,4731,2024,1
+1624,2023-04-17,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,3,22265,14548,394,Net Banking,7717,2023,4
+1625,2024-04-18,Arjun,Delhi,Delhi,North,Office,Notebook,4,49435,36018,1445,Cash,13417,2024,4
+1626,2023-03-15,Arjun,Chennai,Tamil Nadu,South,Furniture,Sofa,2,24270,21919,1968,Net Banking,2351,2023,3
+1627,2024-09-22,Pooja,Chennai,Tamil Nadu,South,Furniture,Sofa,10,17520,13374,1868,Card,4146,2024,9
+1628,2023-03-29,Priya,Jaipur,Rajasthan,North,Office,Mouse,5,17119,14819,1494,Card,2300,2023,3
+1629,2024-05-24,Rohan,Indore,MP,Central,Electronics,Monitor,7,11931,9097,2093,UPI,2834,2024,5
+1630,2023-02-22,Vivek,Mumbai,Maharashtra,West,Electronics,Laptop,9,67250,49326,1951,Card,17924,2023,2
+1631,2023-06-26,Vivek,Jaipur,Rajasthan,North,Furniture,Table,3,18770,12609,2212,Net Banking,6161,2023,6
+1632,2024-12-29,Rahul,Indore,MP,Central,Office,Notebook,2,8434,6295,414,Cash,2139,2024,12
+1633,2023-01-30,Aman,Mumbai,Maharashtra,West,Electronics,Monitor,10,36185,26600,1239,UPI,9585,2023,1
+1634,2024-03-22,Rohan,Mumbai,Maharashtra,West,Furniture,Sofa,2,24909,18564,523,Cash,6345,2024,3
+1635,2023-03-19,Karan,Delhi,Delhi,North,Electronics,Monitor,2,20273,13183,2765,Net Banking,7090,2023,3
+1636,2023-04-13,Aman,Chennai,Tamil Nadu,South,Office,Mouse,5,64227,40985,680,Cash,23242,2023,4
+1637,2024-02-20,Pooja,Mumbai,Maharashtra,West,Electronics,Monitor,2,53004,42906,747,Card,10098,2024,2
+1638,2024-02-12,Arjun,Mumbai,Maharashtra,West,Electronics,Laptop,3,48605,34711,858,UPI,13894,2024,2
+1639,2024-12-02,Vivek,Delhi,Delhi,North,Electronics,Mobile,7,37555,26994,763,UPI,10561,2024,12
+1640,2024-03-21,Sneha,Mumbai,Maharashtra,West,Furniture,Chair,1,55864,47694,430,UPI,8170,2024,3
+1641,2024-05-17,Rohan,Delhi,Delhi,North,Office,Notebook,4,2183,1692,134,Cash,491,2024,5
+1642,2023-04-08,Priya,Indore,MP,Central,Furniture,Table,9,45766,33718,833,Card,12048,2023,4
+1643,2024-05-05,Aman,Mumbai,Maharashtra,West,Office,Keyboard,8,72785,49569,1250,UPI,23216,2024,5
+1644,2024-05-30,Vivek,Chennai,Tamil Nadu,South,Furniture,Chair,1,84067,49671,1305,Net Banking,34396,2024,5
+1645,2023-08-29,Neha,Chennai,Tamil Nadu,South,Office,Notebook,9,11323,10154,1234,UPI,1169,2023,8
+1646,2023-01-21,Neha,Delhi,Delhi,North,Electronics,Monitor,7,17961,13754,426,UPI,4207,2023,1
+1647,2023-07-16,Rahul,Chennai,Tamil Nadu,South,Office,Mouse,5,15545,10964,933,Net Banking,4581,2023,7
+1648,2024-03-10,Vivek,Chennai,Tamil Nadu,South,Electronics,Monitor,5,58825,40285,922,Net Banking,18540,2024,3
+1649,2023-12-10,Rahul,Indore,MP,Central,Electronics,Laptop,7,36285,26728,1974,Card,9557,2023,12
+1650,2024-02-04,Aman,Mumbai,Maharashtra,West,Furniture,Table,3,24768,15039,1620,Cash,9729,2024,2
+1651,2024-12-14,Sneha,Chennai,Tamil Nadu,South,Electronics,Mobile,2,46502,33993,2250,Card,12509,2024,12
+1652,2023-02-16,Priya,Chennai,Tamil Nadu,South,Electronics,Laptop,9,68556,46769,549,Cash,21787,2023,2
+1653,2024-03-23,Vivek,Jaipur,Rajasthan,North,Furniture,Sofa,4,11287,7706,2822,Card,3581,2024,3
+1654,2023-06-26,Karan,Jaipur,Rajasthan,North,Office,Notebook,2,53220,36708,522,UPI,16512,2023,6
+1655,2024-09-06,Rahul,Jaipur,Rajasthan,North,Furniture,Table,3,42239,31366,759,Card,10873,2024,9
+1656,2024-04-12,Pooja,Delhi,Delhi,North,Electronics,Monitor,6,38005,25510,1199,Card,12495,2024,4
+1657,2024-07-16,Aman,Delhi,Delhi,North,Electronics,Monitor,1,42196,38200,1007,Cash,3996,2024,7
+1658,2023-12-26,Neha,Jaipur,Rajasthan,North,Office,Keyboard,1,9268,6472,2951,Card,2796,2023,12
+1659,2024-03-04,Karan,Mumbai,Maharashtra,West,Electronics,Laptop,10,22101,18865,2942,Net Banking,3236,2024,3
+1660,2023-05-25,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,3,48096,34613,1014,Net Banking,13483,2023,5
+1661,2023-12-16,Rahul,Jaipur,Rajasthan,North,Office,Notebook,2,28076,16926,2261,Card,11150,2023,12
+1662,2023-03-23,Karan,Chennai,Tamil Nadu,South,Office,Notebook,8,38954,30301,945,Net Banking,8653,2023,3
+1663,2023-10-15,Rahul,Mumbai,Maharashtra,West,Electronics,Laptop,7,68678,43811,2193,Net Banking,24867,2023,10
+1664,2023-10-11,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,2,28837,23150,1969,Net Banking,5687,2023,10
+1665,2024-05-05,Priya,Delhi,Delhi,North,Furniture,Sofa,5,11802,8403,1681,UPI,3399,2024,5
+1666,2023-08-07,Rahul,Jaipur,Rajasthan,North,Furniture,Table,5,11662,9753,2720,Cash,1909,2023,8
+1667,2023-08-17,Vivek,Delhi,Delhi,North,Furniture,Table,1,66410,47469,289,UPI,18941,2023,8
+1668,2024-05-12,Aman,Indore,MP,Central,Office,Keyboard,8,26612,17489,1501,Card,9123,2024,5
+1669,2023-12-29,Vivek,Jaipur,Rajasthan,North,Office,Notebook,5,2535,2159,2695,Cash,376,2023,12
+1670,2023-11-12,Priya,Indore,MP,Central,Office,Keyboard,4,33595,29573,1838,Card,4022,2023,11
+1671,2023-10-01,Priya,Jaipur,Rajasthan,North,Electronics,Mobile,6,2959,1905,2920,Net Banking,1054,2023,10
+1672,2023-04-30,Arjun,Mumbai,Maharashtra,West,Furniture,Table,7,54683,34017,2406,UPI,20666,2023,4
+1673,2023-09-30,Aman,Chennai,Tamil Nadu,South,Office,Notebook,9,27898,17590,712,UPI,10308,2023,9
+1674,2024-01-10,Rahul,Chennai,Tamil Nadu,South,Furniture,Chair,3,40740,25805,1032,UPI,14935,2024,1
+1675,2024-04-11,Aman,Delhi,Delhi,North,Furniture,Sofa,8,49112,32892,1999,Net Banking,16220,2024,4
+1676,2024-03-28,Sneha,Jaipur,Rajasthan,North,Electronics,Monitor,6,21776,19433,2967,Net Banking,2343,2024,3
+1677,2023-07-13,Rahul,Chennai,Tamil Nadu,South,Office,Mouse,4,69331,43484,555,Card,25847,2023,7
+1678,2024-02-23,Pooja,Delhi,Delhi,North,Furniture,Table,1,57857,41334,2194,UPI,16523,2024,2
+1679,2023-01-08,Rahul,Jaipur,Rajasthan,North,Office,Keyboard,2,47989,29422,2686,Card,18567,2023,1
+1680,2024-09-12,Sneha,Indore,MP,Central,Electronics,Monitor,6,26386,19561,549,Cash,6825,2024,9
+1681,2024-05-29,Arjun,Indore,MP,Central,Furniture,Table,5,32398,21654,260,Cash,10744,2024,5
+1682,2024-08-05,Pooja,Mumbai,Maharashtra,West,Furniture,Table,5,69417,48576,2852,Cash,20841,2024,8
+1683,2023-05-23,Arjun,Chennai,Tamil Nadu,South,Furniture,Sofa,10,46223,38553,2444,Cash,7670,2023,5
+1684,2023-11-21,Aman,Mumbai,Maharashtra,West,Furniture,Table,4,62457,41494,1025,Net Banking,20963,2023,11
+1685,2024-11-09,Aman,Jaipur,Rajasthan,North,Office,Notebook,8,71420,43329,1764,Card,28091,2024,11
+1686,2023-08-28,Vivek,Indore,MP,Central,Furniture,Chair,5,10703,6901,1815,Net Banking,3802,2023,8
+1687,2023-07-20,Priya,Jaipur,Rajasthan,North,Electronics,Mobile,10,28653,18480,1408,Net Banking,10173,2023,7
+1688,2024-08-20,Rahul,Mumbai,Maharashtra,West,Furniture,Sofa,5,63143,38658,2237,Card,24485,2024,8
+1689,2023-06-12,Karan,Jaipur,Rajasthan,North,Electronics,Mobile,5,12620,7611,1791,Card,5009,2023,6
+1690,2024-01-30,Aman,Indore,MP,Central,Furniture,Table,10,18936,16890,881,Card,2046,2024,1
+1691,2024-10-25,Vivek,Indore,MP,Central,Electronics,Monitor,10,64619,47402,914,Net Banking,17217,2024,10
+1692,2024-02-14,Rahul,Delhi,Delhi,North,Electronics,Monitor,8,47015,38022,1926,UPI,8993,2024,2
+1693,2024-02-23,Sneha,Jaipur,Rajasthan,North,Electronics,Laptop,4,32831,28242,2367,UPI,4589,2024,2
+1694,2024-01-03,Vivek,Delhi,Delhi,North,Electronics,Mobile,10,30531,25788,407,Card,4743,2024,1
+1695,2024-09-17,Neha,Indore,MP,Central,Electronics,Laptop,1,3171,1925,2622,Net Banking,1246,2024,9
+1696,2023-09-07,Karan,Chennai,Tamil Nadu,South,Electronics,Laptop,9,58439,43898,568,UPI,14541,2023,9
+1697,2024-05-23,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,7,65055,49206,2140,Net Banking,15849,2024,5
+1698,2023-12-19,Rohan,Delhi,Delhi,North,Office,Keyboard,8,47346,28205,2348,Net Banking,19141,2023,12
+1699,2024-09-13,Neha,Delhi,Delhi,North,Furniture,Table,3,16518,12558,657,UPI,3960,2024,9
+1700,2023-11-26,Pooja,Jaipur,Rajasthan,North,Office,Notebook,3,14599,10561,1357,Card,4038,2023,11
+1701,2023-04-16,Arjun,Indore,MP,Central,Office,Keyboard,4,55954,33210,2573,Cash,22744,2023,4
+1702,2024-08-24,Priya,Indore,MP,Central,Electronics,Monitor,2,30054,17870,323,Cash,12184,2024,8
+1703,2023-08-25,Arjun,Delhi,Delhi,North,Electronics,Mobile,6,76055,46284,2452,UPI,29771,2023,8
+1704,2023-03-07,Pooja,Jaipur,Rajasthan,North,Electronics,Monitor,7,48739,32006,966,UPI,16733,2023,3
+1705,2023-06-01,Rohan,Mumbai,Maharashtra,West,Electronics,Laptop,10,41005,27470,2203,Cash,13535,2023,6
+1706,2024-09-02,Aman,Delhi,Delhi,North,Furniture,Table,1,49437,31228,2324,Cash,18209,2024,9
+1707,2024-12-28,Vivek,Mumbai,Maharashtra,West,Furniture,Chair,6,52380,32175,97,Card,20205,2024,12
+1708,2024-02-28,Rohan,Chennai,Tamil Nadu,South,Office,Keyboard,6,50840,36771,995,Net Banking,14069,2024,2
+1709,2023-07-18,Rohan,Jaipur,Rajasthan,North,Electronics,Laptop,4,27741,17840,1151,Net Banking,9901,2023,7
+1710,2024-05-26,Aman,Delhi,Delhi,North,Office,Mouse,10,59925,38717,1441,Card,21208,2024,5
+1711,2023-05-02,Priya,Delhi,Delhi,North,Furniture,Chair,1,20141,11917,424,Net Banking,8224,2023,5
+1712,2024-05-13,Karan,Indore,MP,Central,Office,Mouse,5,32256,27759,850,Net Banking,4497,2024,5
+1713,2024-05-24,Aman,Delhi,Delhi,North,Electronics,Mobile,6,24348,18741,1675,Net Banking,5607,2024,5
+1714,2024-01-28,Rahul,Chennai,Tamil Nadu,South,Furniture,Table,1,33879,26440,2944,UPI,7439,2024,1
+1715,2024-06-10,Aman,Chennai,Tamil Nadu,South,Electronics,Laptop,4,46207,38330,247,Net Banking,7877,2024,6
+1716,2024-05-28,Karan,Jaipur,Rajasthan,North,Office,Mouse,1,53100,33282,1066,Cash,19818,2024,5
+1717,2024-10-31,Karan,Chennai,Tamil Nadu,South,Furniture,Table,9,69717,49005,2116,Net Banking,20712,2024,10
+1718,2024-10-09,Neha,Mumbai,Maharashtra,West,Office,Keyboard,9,77884,48412,1482,Net Banking,29472,2024,10
+1719,2024-03-27,Neha,Delhi,Delhi,North,Furniture,Table,10,38941,35010,2989,UPI,3931,2024,3
+1720,2023-10-28,Karan,Chennai,Tamil Nadu,South,Electronics,Monitor,1,28966,19507,2022,Card,9459,2023,10
+1721,2023-06-14,Pooja,Mumbai,Maharashtra,West,Electronics,Laptop,3,19831,13385,2741,Net Banking,6446,2023,6
+1722,2023-06-26,Neha,Jaipur,Rajasthan,North,Electronics,Mobile,4,3718,2206,2954,Card,1512,2023,6
+1723,2023-01-01,Neha,Jaipur,Rajasthan,North,Furniture,Table,6,41494,24811,252,Card,16683,2023,1
+1724,2024-08-04,Rohan,Delhi,Delhi,North,Office,Keyboard,8,50903,37467,640,Cash,13436,2024,8
+1725,2023-02-05,Priya,Chennai,Tamil Nadu,South,Office,Keyboard,10,80439,47883,1863,Net Banking,32556,2023,2
+1726,2023-06-22,Priya,Indore,MP,Central,Office,Mouse,5,55453,40923,1053,Card,14530,2023,6
+1727,2023-09-15,Pooja,Delhi,Delhi,North,Electronics,Mobile,8,18581,14384,1097,Card,4197,2023,9
+1728,2023-08-15,Sneha,Mumbai,Maharashtra,West,Electronics,Mobile,3,49586,37596,2733,UPI,11990,2023,8
+1729,2024-05-08,Aman,Indore,MP,Central,Electronics,Laptop,2,21638,14481,1387,Cash,7157,2024,5
+1730,2023-01-10,Vivek,Jaipur,Rajasthan,North,Furniture,Table,3,25695,17808,2312,Net Banking,7887,2023,1
+1731,2024-08-13,Vivek,Indore,MP,Central,Furniture,Table,5,17172,15111,864,Card,2061,2024,8
+1732,2023-11-02,Rohan,Mumbai,Maharashtra,West,Electronics,Laptop,8,44634,31598,525,Cash,13036,2023,11
+1733,2023-03-20,Rahul,Mumbai,Maharashtra,West,Electronics,Mobile,2,4237,3052,2859,Card,1185,2023,3
+1734,2024-06-23,Pooja,Jaipur,Rajasthan,North,Furniture,Table,2,14187,10080,1363,Card,4107,2024,6
+1735,2023-05-01,Rahul,Delhi,Delhi,North,Office,Notebook,4,30138,19598,1911,Net Banking,10540,2023,5
+1736,2023-01-26,Arjun,Jaipur,Rajasthan,North,Electronics,Laptop,6,45417,26791,2462,Net Banking,18626,2023,1
+1737,2023-03-11,Priya,Jaipur,Rajasthan,North,Furniture,Chair,9,7252,5475,2074,Card,1777,2023,3
+1738,2024-03-14,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,2,54697,45346,1742,Card,9351,2024,3
+1739,2023-08-19,Priya,Indore,MP,Central,Electronics,Monitor,2,28995,20114,2904,Net Banking,8881,2023,8
+1740,2024-08-25,Pooja,Mumbai,Maharashtra,West,Office,Mouse,8,29602,25527,578,UPI,4075,2024,8
+1741,2023-08-11,Pooja,Indore,MP,Central,Office,Mouse,9,27439,24914,340,UPI,2525,2023,8
+1742,2023-04-17,Vivek,Jaipur,Rajasthan,North,Furniture,Chair,7,16860,10152,2682,Card,6708,2023,4
+1743,2023-10-10,Pooja,Indore,MP,Central,Electronics,Monitor,8,59515,44078,2309,Net Banking,15437,2023,10
+1744,2023-01-06,Aman,Chennai,Tamil Nadu,South,Office,Keyboard,6,17965,15598,2535,Cash,2367,2023,1
+1745,2024-07-05,Priya,Indore,MP,Central,Office,Notebook,2,21539,17216,572,Net Banking,4323,2024,7
+1746,2023-05-20,Aman,Jaipur,Rajasthan,North,Office,Keyboard,6,19861,15147,163,UPI,4714,2023,5
+1747,2023-11-17,Neha,Chennai,Tamil Nadu,South,Office,Keyboard,9,49824,44801,503,Card,5023,2023,11
+1748,2024-07-19,Rohan,Chennai,Tamil Nadu,South,Office,Notebook,7,48747,34877,103,UPI,13870,2024,7
+1749,2023-09-29,Rahul,Delhi,Delhi,North,Furniture,Sofa,6,75398,45964,1143,Net Banking,29434,2023,9
+1750,2023-05-02,Rohan,Indore,MP,Central,Electronics,Laptop,2,27383,20599,1346,Card,6784,2023,5
+1751,2024-08-21,Pooja,Chennai,Tamil Nadu,South,Electronics,Laptop,9,35594,31088,1464,Net Banking,4506,2024,8
+1752,2023-03-14,Neha,Indore,MP,Central,Electronics,Laptop,7,56419,44584,2331,UPI,11835,2023,3
+1753,2024-07-20,Sneha,Chennai,Tamil Nadu,South,Electronics,Mobile,10,44298,33870,2404,UPI,10428,2024,7
+1754,2024-09-21,Aman,Delhi,Delhi,North,Furniture,Sofa,4,13540,11683,2511,Cash,1857,2024,9
+1755,2023-07-26,Vivek,Mumbai,Maharashtra,West,Electronics,Laptop,7,47933,31659,254,UPI,16274,2023,7
+1756,2024-10-27,Karan,Mumbai,Maharashtra,West,Electronics,Monitor,7,17195,11260,458,Card,5935,2024,10
+1757,2023-01-19,Pooja,Jaipur,Rajasthan,North,Furniture,Sofa,1,32415,25940,2260,Net Banking,6475,2023,1
+1758,2024-08-29,Rohan,Indore,MP,Central,Furniture,Table,7,3928,3062,2949,Net Banking,866,2024,8
+1759,2023-12-08,Sneha,Mumbai,Maharashtra,West,Office,Mouse,10,28996,18998,1312,Cash,9998,2023,12
+1760,2024-05-16,Arjun,Indore,MP,Central,Electronics,Mobile,6,13384,10729,1264,Net Banking,2655,2024,5
+1761,2024-03-25,Rahul,Indore,MP,Central,Electronics,Laptop,6,21106,14759,947,Net Banking,6347,2024,3
+1762,2024-06-18,Pooja,Chennai,Tamil Nadu,South,Electronics,Mobile,4,10797,7666,244,UPI,3131,2024,6
+1763,2024-05-06,Arjun,Delhi,Delhi,North,Office,Keyboard,9,36155,32806,613,Card,3349,2024,5
+1764,2024-09-23,Vivek,Chennai,Tamil Nadu,South,Electronics,Mobile,9,13928,11546,2160,UPI,2382,2024,9
+1765,2023-08-04,Arjun,Chennai,Tamil Nadu,South,Furniture,Table,9,14208,9835,338,Card,4373,2023,8
+1766,2024-11-15,Rohan,Mumbai,Maharashtra,West,Electronics,Laptop,9,62378,46545,2502,Cash,15833,2024,11
+1767,2023-04-14,Vivek,Chennai,Tamil Nadu,South,Office,Keyboard,1,37399,27263,1071,Cash,10136,2023,4
+1768,2024-02-22,Rohan,Jaipur,Rajasthan,North,Office,Notebook,3,14089,9159,2069,Net Banking,4930,2024,2
+1769,2024-02-16,Vivek,Chennai,Tamil Nadu,South,Office,Keyboard,4,18416,16639,2024,Card,1777,2024,2
+1770,2024-11-17,Rohan,Jaipur,Rajasthan,North,Furniture,Sofa,3,13798,9724,2151,Cash,4074,2024,11
+1771,2023-02-14,Rahul,Delhi,Delhi,North,Office,Mouse,2,56370,39804,1327,Cash,16566,2023,2
+1772,2024-07-15,Sneha,Delhi,Delhi,North,Furniture,Sofa,4,4202,3819,134,Net Banking,383,2024,7
+1773,2024-06-29,Arjun,Mumbai,Maharashtra,West,Furniture,Table,8,53425,42576,187,UPI,10849,2024,6
+1774,2023-10-14,Pooja,Chennai,Tamil Nadu,South,Furniture,Table,4,74945,47055,990,UPI,27890,2023,10
+1775,2024-05-22,Rohan,Delhi,Delhi,North,Office,Keyboard,2,70595,43819,2269,Net Banking,26776,2024,5
+1776,2023-07-05,Neha,Delhi,Delhi,North,Office,Mouse,10,74084,47024,1336,Net Banking,27060,2023,7
+1777,2024-11-20,Sneha,Mumbai,Maharashtra,West,Office,Notebook,10,40376,29064,1069,UPI,11312,2024,11
+1778,2023-03-09,Sneha,Indore,MP,Central,Electronics,Laptop,7,71701,44834,1128,UPI,26867,2023,3
+1779,2024-06-25,Sneha,Jaipur,Rajasthan,North,Electronics,Laptop,6,46960,33827,515,Card,13133,2024,6
+1780,2024-05-08,Vivek,Mumbai,Maharashtra,West,Electronics,Monitor,2,61251,42839,2173,UPI,18412,2024,5
+1781,2024-09-11,Rahul,Mumbai,Maharashtra,West,Electronics,Monitor,3,61377,45006,590,Net Banking,16371,2024,9
+1782,2023-07-11,Sneha,Delhi,Delhi,North,Electronics,Monitor,6,52476,31140,507,Cash,21336,2023,7
+1783,2024-06-30,Rohan,Chennai,Tamil Nadu,South,Office,Notebook,1,48178,31800,2484,Card,16378,2024,6
+1784,2023-02-16,Rohan,Delhi,Delhi,North,Furniture,Sofa,9,29687,19785,1855,Card,9902,2023,2
+1785,2023-12-27,Aman,Indore,MP,Central,Electronics,Mobile,5,15005,9346,568,Cash,5659,2023,12
+1786,2023-02-01,Vivek,Delhi,Delhi,North,Furniture,Chair,2,51124,42609,773,Cash,8515,2023,2
+1787,2024-07-04,Priya,Chennai,Tamil Nadu,South,Furniture,Sofa,3,8025,4760,1743,Cash,3265,2024,7
+1788,2024-01-02,Vivek,Chennai,Tamil Nadu,South,Furniture,Table,3,25487,17664,1701,Card,7823,2024,1
+1789,2024-06-27,Pooja,Indore,MP,Central,Electronics,Mobile,7,79308,47780,77,Card,31528,2024,6
+1790,2023-11-09,Rahul,Mumbai,Maharashtra,West,Furniture,Table,7,19012,11354,2057,Card,7658,2023,11
+1791,2024-10-21,Pooja,Delhi,Delhi,North,Office,Mouse,1,55818,32982,1376,Cash,22836,2024,10
+1792,2024-05-21,Aman,Chennai,Tamil Nadu,South,Electronics,Laptop,1,47647,34899,437,Card,12748,2024,5
+1793,2023-04-09,Karan,Chennai,Tamil Nadu,South,Electronics,Mobile,2,50758,37629,418,Cash,13129,2023,4
+1794,2024-10-15,Rohan,Delhi,Delhi,North,Furniture,Table,9,18583,15854,2253,Card,2729,2024,10
+1795,2023-11-27,Neha,Jaipur,Rajasthan,North,Furniture,Table,6,29779,17829,1135,Cash,11950,2023,11
+1796,2024-02-03,Vivek,Chennai,Tamil Nadu,South,Furniture,Sofa,4,56752,47496,2719,Card,9256,2024,2
+1797,2023-12-05,Arjun,Jaipur,Rajasthan,North,Electronics,Monitor,7,42779,36214,2334,Cash,6565,2023,12
+1798,2024-12-22,Sneha,Jaipur,Rajasthan,North,Furniture,Sofa,10,53352,41178,1601,Net Banking,12174,2024,12
+1799,2024-11-03,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,1,58204,48351,2657,Net Banking,9853,2024,11
+1800,2023-05-04,Karan,Delhi,Delhi,North,Electronics,Laptop,6,21417,16986,2509,Cash,4431,2023,5
+1801,2023-10-12,Arjun,Mumbai,Maharashtra,West,Office,Keyboard,2,52884,33842,392,Cash,19042,2023,10
+1802,2023-12-24,Sneha,Indore,MP,Central,Electronics,Monitor,5,29298,22095,2469,Card,7203,2023,12
+1803,2023-09-23,Pooja,Indore,MP,Central,Electronics,Laptop,2,57067,36939,1847,UPI,20128,2023,9
+1804,2024-03-17,Karan,Indore,MP,Central,Office,Keyboard,6,17137,14213,557,UPI,2924,2024,3
+1805,2023-10-03,Vivek,Mumbai,Maharashtra,West,Office,Keyboard,3,55274,37743,1192,UPI,17531,2023,10
+1806,2023-04-16,Vivek,Mumbai,Maharashtra,West,Furniture,Table,1,66946,40336,1651,UPI,26610,2023,4
+1807,2024-03-01,Aman,Jaipur,Rajasthan,North,Office,Mouse,8,18163,11108,1832,Cash,7055,2024,3
+1808,2024-07-14,Arjun,Indore,MP,Central,Furniture,Chair,9,52034,41415,1118,Net Banking,10619,2024,7
+1809,2023-05-13,Rahul,Indore,MP,Central,Electronics,Monitor,6,54025,44593,68,Net Banking,9432,2023,5
+1810,2023-03-21,Pooja,Delhi,Delhi,North,Furniture,Chair,4,76208,44835,2116,Net Banking,31373,2023,3
+1811,2024-08-05,Neha,Mumbai,Maharashtra,West,Office,Notebook,4,43738,30997,2723,Net Banking,12741,2024,8
+1812,2024-08-03,Priya,Chennai,Tamil Nadu,South,Electronics,Laptop,7,65645,48091,687,Cash,17554,2024,8
+1813,2023-01-16,Rahul,Chennai,Tamil Nadu,South,Furniture,Table,3,30708,22540,1376,UPI,8168,2023,1
+1814,2024-06-03,Vivek,Mumbai,Maharashtra,West,Office,Keyboard,4,21591,17683,216,UPI,3908,2024,6
+1815,2023-02-01,Karan,Indore,MP,Central,Electronics,Laptop,8,39166,25423,1441,Cash,13743,2023,2
+1816,2024-01-21,Sneha,Indore,MP,Central,Furniture,Sofa,4,39211,27755,2348,Cash,11456,2024,1
+1817,2024-02-27,Rohan,Chennai,Tamil Nadu,South,Furniture,Chair,1,37346,28560,268,Card,8786,2024,2
+1818,2024-06-26,Pooja,Chennai,Tamil Nadu,South,Furniture,Table,2,61813,41575,568,Net Banking,20238,2024,6
+1819,2024-07-10,Aman,Chennai,Tamil Nadu,South,Furniture,Sofa,7,5488,4582,319,Card,906,2024,7
+1820,2024-01-07,Aman,Indore,MP,Central,Office,Notebook,10,34374,28592,1509,Net Banking,5782,2024,1
+1821,2024-11-22,Neha,Indore,MP,Central,Furniture,Table,2,31034,19154,2260,Cash,11880,2024,11
+1822,2024-12-09,Rohan,Jaipur,Rajasthan,North,Furniture,Table,9,61105,42586,1645,Card,18519,2024,12
+1823,2024-03-07,Aman,Jaipur,Rajasthan,North,Electronics,Laptop,3,40301,28309,169,Cash,11992,2024,3
+1824,2024-12-06,Arjun,Delhi,Delhi,North,Electronics,Laptop,7,41241,33809,146,Cash,7432,2024,12
+1825,2024-10-30,Arjun,Mumbai,Maharashtra,West,Electronics,Laptop,10,8628,6413,59,Card,2215,2024,10
+1826,2023-07-03,Priya,Indore,MP,Central,Electronics,Monitor,3,54658,48759,1830,Card,5899,2023,7
+1827,2024-03-02,Priya,Indore,MP,Central,Office,Keyboard,5,25772,19721,1442,Card,6051,2024,3
+1828,2023-02-02,Arjun,Mumbai,Maharashtra,West,Office,Keyboard,3,32428,21952,857,Cash,10476,2023,2
+1829,2024-09-13,Arjun,Indore,MP,Central,Office,Mouse,10,51452,31525,40,Cash,19927,2024,9
+1830,2023-11-25,Rohan,Delhi,Delhi,North,Furniture,Table,4,23239,19110,2022,UPI,4129,2023,11
+1831,2023-03-31,Sneha,Delhi,Delhi,North,Furniture,Chair,3,6459,5579,2329,Cash,880,2023,3
+1832,2024-12-18,Pooja,Indore,MP,Central,Furniture,Table,4,63809,42503,1046,Net Banking,21306,2024,12
+1833,2024-12-21,Rohan,Mumbai,Maharashtra,West,Office,Keyboard,3,43402,26907,782,Cash,16495,2024,12
+1834,2023-10-25,Karan,Jaipur,Rajasthan,North,Office,Notebook,1,23222,19945,2522,UPI,3277,2023,10
+1835,2024-09-07,Pooja,Chennai,Tamil Nadu,South,Furniture,Table,10,25536,21534,2825,UPI,4002,2024,9
+1836,2024-07-26,Rahul,Delhi,Delhi,North,Electronics,Monitor,4,46689,27650,330,Net Banking,19039,2024,7
+1837,2024-10-22,Karan,Indore,MP,Central,Furniture,Table,3,48137,31452,102,Net Banking,16685,2024,10
+1838,2024-10-18,Vivek,Jaipur,Rajasthan,North,Furniture,Sofa,10,37288,28534,1762,Net Banking,8754,2024,10
+1839,2024-04-19,Rohan,Jaipur,Rajasthan,North,Electronics,Monitor,5,47416,33697,657,Cash,13719,2024,4
+1840,2024-04-23,Arjun,Indore,MP,Central,Office,Notebook,1,69538,49497,2752,UPI,20041,2024,4
+1841,2024-05-20,Priya,Indore,MP,Central,Furniture,Table,4,56009,33345,150,Net Banking,22664,2024,5
+1842,2023-10-11,Neha,Chennai,Tamil Nadu,South,Office,Mouse,5,21615,15533,1725,UPI,6082,2023,10
+1843,2024-04-11,Rohan,Mumbai,Maharashtra,West,Furniture,Sofa,9,18374,16617,2099,Net Banking,1757,2024,4
+1844,2024-03-18,Pooja,Mumbai,Maharashtra,West,Office,Keyboard,4,53553,41503,1499,Card,12050,2024,3
+1845,2023-04-20,Pooja,Delhi,Delhi,North,Office,Notebook,7,32970,19965,1539,Cash,13005,2023,4
+1846,2023-11-17,Priya,Delhi,Delhi,North,Electronics,Monitor,4,50943,39354,1945,Cash,11589,2023,11
+1847,2024-04-19,Pooja,Chennai,Tamil Nadu,South,Electronics,Mobile,6,37854,28193,209,Cash,9661,2024,4
+1848,2024-08-19,Sneha,Delhi,Delhi,North,Office,Notebook,10,64859,40370,2443,Cash,24489,2024,8
+1849,2023-03-23,Neha,Chennai,Tamil Nadu,South,Office,Mouse,4,43938,32515,2147,UPI,11423,2023,3
+1850,2024-12-26,Pooja,Delhi,Delhi,North,Electronics,Laptop,2,20948,14633,1470,Card,6315,2024,12
+1851,2023-05-13,Pooja,Jaipur,Rajasthan,North,Office,Keyboard,4,17392,10332,2715,UPI,7060,2023,5
+1852,2023-05-27,Pooja,Jaipur,Rajasthan,North,Office,Keyboard,7,69046,44902,485,Cash,24144,2023,5
+1853,2024-04-22,Arjun,Jaipur,Rajasthan,North,Office,Notebook,8,22783,13511,366,Cash,9272,2024,4
+1854,2023-08-15,Karan,Mumbai,Maharashtra,West,Office,Notebook,8,35716,28163,15,Cash,7553,2023,8
+1855,2024-03-02,Pooja,Delhi,Delhi,North,Office,Mouse,10,11729,7368,2686,Card,4361,2024,3
+1856,2024-01-03,Sneha,Delhi,Delhi,North,Electronics,Laptop,9,39258,34366,1061,Net Banking,4892,2024,1
+1857,2024-05-08,Priya,Delhi,Delhi,North,Electronics,Mobile,2,13034,11530,2926,UPI,1504,2024,5
+1858,2024-09-02,Neha,Jaipur,Rajasthan,North,Electronics,Monitor,7,32426,19900,565,UPI,12526,2024,9
+1859,2024-05-23,Vivek,Delhi,Delhi,North,Office,Mouse,6,20088,13562,2338,UPI,6526,2024,5
+1860,2024-11-29,Rohan,Mumbai,Maharashtra,West,Furniture,Table,1,44550,28570,1378,Net Banking,15980,2024,11
+1861,2024-05-14,Vivek,Mumbai,Maharashtra,West,Furniture,Table,6,42347,28433,1075,Net Banking,13914,2024,5
+1862,2023-05-15,Neha,Delhi,Delhi,North,Furniture,Table,2,5106,3550,1094,UPI,1556,2023,5
+1863,2023-12-23,Pooja,Jaipur,Rajasthan,North,Electronics,Laptop,8,42927,35404,1980,Net Banking,7523,2023,12
+1864,2023-09-13,Aman,Chennai,Tamil Nadu,South,Furniture,Chair,10,5338,4432,89,Net Banking,906,2023,9
+1865,2024-11-02,Aman,Indore,MP,Central,Electronics,Laptop,6,13823,9929,685,Net Banking,3894,2024,11
+1866,2024-06-28,Aman,Jaipur,Rajasthan,North,Office,Mouse,9,4185,2538,1155,Card,1647,2024,6
+1867,2024-11-15,Pooja,Jaipur,Rajasthan,North,Furniture,Chair,9,49421,42640,2187,Cash,6781,2024,11
+1868,2024-04-27,Rohan,Chennai,Tamil Nadu,South,Furniture,Sofa,4,74320,49267,1549,Card,25053,2024,4
+1869,2023-07-10,Priya,Indore,MP,Central,Electronics,Monitor,3,35374,31447,1804,Net Banking,3927,2023,7
+1870,2023-07-07,Karan,Jaipur,Rajasthan,North,Electronics,Monitor,5,34485,21219,2602,Net Banking,13266,2023,7
+1871,2023-04-16,Pooja,Indore,MP,Central,Electronics,Mobile,6,47528,33916,1996,Cash,13612,2023,4
+1872,2024-12-08,Karan,Chennai,Tamil Nadu,South,Furniture,Table,7,7404,5171,1503,Cash,2233,2024,12
+1873,2023-10-29,Arjun,Jaipur,Rajasthan,North,Office,Mouse,2,12202,8559,1273,Cash,3643,2023,10
+1874,2024-06-29,Rahul,Chennai,Tamil Nadu,South,Electronics,Mobile,4,54723,34711,1660,Net Banking,20012,2024,6
+1875,2024-05-27,Priya,Indore,MP,Central,Electronics,Mobile,3,45727,40525,1626,Net Banking,5202,2024,5
+1876,2023-02-01,Neha,Jaipur,Rajasthan,North,Office,Mouse,4,49942,41820,1170,Net Banking,8122,2023,2
+1877,2024-05-03,Arjun,Indore,MP,Central,Office,Notebook,6,38105,23559,2319,UPI,14546,2024,5
+1878,2023-06-29,Priya,Chennai,Tamil Nadu,South,Furniture,Chair,5,68804,42493,2657,Cash,26311,2023,6
+1879,2023-11-11,Rohan,Jaipur,Rajasthan,North,Electronics,Monitor,6,55777,48766,2065,Cash,7011,2023,11
+1880,2023-10-28,Karan,Indore,MP,Central,Furniture,Chair,10,17843,15279,1075,Net Banking,2564,2023,10
+1881,2023-08-30,Karan,Delhi,Delhi,North,Furniture,Sofa,6,72005,48425,2692,Card,23580,2023,8
+1882,2023-01-10,Pooja,Chennai,Tamil Nadu,South,Electronics,Laptop,4,58882,36848,2181,Net Banking,22034,2023,1
+1883,2023-07-24,Rahul,Jaipur,Rajasthan,North,Furniture,Table,10,44401,30517,742,Card,13884,2023,7
+1884,2024-10-19,Rahul,Jaipur,Rajasthan,North,Electronics,Mobile,7,30707,25795,2188,UPI,4912,2024,10
+1885,2023-09-22,Aman,Jaipur,Rajasthan,North,Furniture,Table,2,38584,32125,604,Net Banking,6459,2023,9
+1886,2024-04-30,Neha,Jaipur,Rajasthan,North,Office,Notebook,7,54479,36282,193,UPI,18197,2024,4
+1887,2024-03-31,Arjun,Delhi,Delhi,North,Furniture,Table,4,66425,42378,1069,Net Banking,24047,2024,3
+1888,2023-08-05,Sneha,Indore,MP,Central,Electronics,Laptop,6,29209,25069,201,Cash,4140,2023,8
+1889,2024-01-20,Aman,Chennai,Tamil Nadu,South,Furniture,Sofa,1,43205,33326,1108,UPI,9879,2024,1
+1890,2024-09-13,Priya,Mumbai,Maharashtra,West,Furniture,Table,1,51428,38617,794,UPI,12811,2024,9
+1891,2023-10-02,Arjun,Jaipur,Rajasthan,North,Furniture,Sofa,10,4653,2952,428,Card,1701,2023,10
+1892,2024-04-01,Priya,Delhi,Delhi,North,Office,Mouse,9,49731,44529,117,Net Banking,5202,2024,4
+1893,2023-04-25,Karan,Chennai,Tamil Nadu,South,Office,Mouse,8,53024,31517,2692,Cash,21507,2023,4
+1894,2024-11-07,Aman,Indore,MP,Central,Electronics,Laptop,8,40216,29236,255,UPI,10980,2024,11
+1895,2024-05-15,Aman,Jaipur,Rajasthan,North,Electronics,Mobile,7,47966,37123,748,Net Banking,10843,2024,5
+1896,2023-03-19,Rohan,Chennai,Tamil Nadu,South,Office,Keyboard,3,83197,49037,477,Cash,34160,2023,3
+1897,2023-06-27,Rahul,Chennai,Tamil Nadu,South,Office,Notebook,7,51601,40491,363,UPI,11110,2023,6
+1898,2023-03-06,Rohan,Mumbai,Maharashtra,West,Office,Mouse,1,18045,15935,430,Cash,2110,2023,3
+1899,2023-02-09,Rohan,Jaipur,Rajasthan,North,Furniture,Sofa,4,56799,40076,2651,Net Banking,16723,2023,2
+1900,2024-08-26,Karan,Mumbai,Maharashtra,West,Electronics,Laptop,3,63109,46674,333,Cash,16435,2024,8
+1901,2023-08-31,Pooja,Indore,MP,Central,Office,Notebook,1,3010,2237,1219,Net Banking,773,2023,8
+1902,2023-09-01,Karan,Chennai,Tamil Nadu,South,Furniture,Chair,8,21356,16966,662,UPI,4390,2023,9
+1903,2024-11-09,Pooja,Delhi,Delhi,North,Furniture,Chair,1,34303,25189,838,Card,9114,2024,11
+1904,2024-07-27,Neha,Indore,MP,Central,Office,Mouse,10,11230,8331,2108,Card,2899,2024,7
+1905,2024-04-10,Rahul,Chennai,Tamil Nadu,South,Electronics,Monitor,2,47846,40855,295,UPI,6991,2024,4
+1906,2023-02-08,Rahul,Chennai,Tamil Nadu,South,Office,Keyboard,2,15332,10530,1193,UPI,4802,2023,2
+1907,2024-04-29,Rohan,Delhi,Delhi,North,Office,Notebook,10,9277,8287,971,UPI,990,2024,4
+1908,2023-06-09,Aman,Jaipur,Rajasthan,North,Office,Keyboard,10,45457,30620,892,Net Banking,14837,2023,6
+1909,2023-01-18,Karan,Delhi,Delhi,North,Electronics,Mobile,9,44406,26452,733,Net Banking,17954,2023,1
+1910,2023-12-24,Karan,Chennai,Tamil Nadu,South,Office,Keyboard,8,44625,26871,2131,Net Banking,17754,2023,12
+1911,2024-10-07,Pooja,Delhi,Delhi,North,Electronics,Mobile,7,19623,12315,2678,Cash,7308,2024,10
+1912,2024-03-02,Pooja,Chennai,Tamil Nadu,South,Office,Notebook,3,33559,24396,121,Cash,9163,2024,3
+1913,2024-09-13,Sneha,Delhi,Delhi,North,Office,Keyboard,4,46454,35754,2225,Net Banking,10700,2024,9
+1914,2023-03-01,Vivek,Chennai,Tamil Nadu,South,Electronics,Laptop,5,47743,29679,1362,Card,18064,2023,3
+1915,2024-09-28,Pooja,Delhi,Delhi,North,Office,Keyboard,7,7347,4459,981,UPI,2888,2024,9
+1916,2023-03-15,Pooja,Chennai,Tamil Nadu,South,Electronics,Monitor,5,35552,22491,1668,Cash,13061,2023,3
+1917,2023-02-12,Sneha,Indore,MP,Central,Furniture,Chair,6,18085,13801,2460,Net Banking,4284,2023,2
+1918,2023-01-06,Pooja,Mumbai,Maharashtra,West,Furniture,Table,2,14590,9674,824,UPI,4916,2023,1
+1919,2024-12-28,Vivek,Mumbai,Maharashtra,West,Electronics,Mobile,2,51062,30272,2433,Net Banking,20790,2024,12
+1920,2023-06-10,Vivek,Delhi,Delhi,North,Electronics,Mobile,8,79226,49547,2311,Net Banking,29679,2023,6
+1921,2024-11-01,Pooja,Jaipur,Rajasthan,North,Furniture,Chair,4,40115,33742,54,Cash,6373,2024,11
+1922,2023-01-01,Vivek,Delhi,Delhi,North,Office,Notebook,1,69858,48060,994,UPI,21798,2023,1
+1923,2023-02-04,Rahul,Jaipur,Rajasthan,North,Furniture,Chair,5,49218,43487,2020,UPI,5731,2023,2
+1924,2024-07-29,Sneha,Indore,MP,Central,Electronics,Laptop,3,49727,40594,1598,UPI,9133,2024,7
+1925,2023-05-16,Arjun,Delhi,Delhi,North,Furniture,Sofa,2,49008,43017,1800,Cash,5991,2023,5
+1926,2024-06-29,Vivek,Chennai,Tamil Nadu,South,Office,Notebook,8,50916,30477,1321,Card,20439,2024,6
+1927,2024-09-09,Vivek,Chennai,Tamil Nadu,South,Office,Notebook,9,69255,43550,2786,UPI,25705,2024,9
+1928,2023-01-02,Neha,Delhi,Delhi,North,Furniture,Chair,4,4748,3576,2693,Cash,1172,2023,1
+1929,2024-07-29,Sneha,Chennai,Tamil Nadu,South,Furniture,Sofa,3,29970,18850,2931,UPI,11120,2024,7
+1930,2024-01-24,Arjun,Mumbai,Maharashtra,West,Office,Mouse,2,46726,29414,2293,Net Banking,17312,2024,1
+1931,2023-11-21,Rohan,Mumbai,Maharashtra,West,Office,Notebook,8,64238,40689,2389,Card,23549,2023,11
+1932,2024-11-25,Vivek,Jaipur,Rajasthan,North,Electronics,Mobile,7,22944,18115,2336,Card,4829,2024,11
+1933,2023-07-04,Rahul,Delhi,Delhi,North,Electronics,Laptop,10,18118,15930,136,UPI,2188,2023,7
+1934,2024-04-06,Neha,Jaipur,Rajasthan,North,Office,Keyboard,7,40959,29871,1823,Cash,11088,2024,4
+1935,2024-10-21,Neha,Indore,MP,Central,Electronics,Monitor,1,2402,1523,955,Cash,879,2024,10
+1936,2024-08-20,Karan,Delhi,Delhi,North,Furniture,Chair,9,18411,11075,66,Cash,7336,2024,8
+1937,2024-08-21,Karan,Delhi,Delhi,North,Furniture,Sofa,7,39605,28673,1786,UPI,10932,2024,8
+1938,2023-05-18,Neha,Indore,MP,Central,Office,Keyboard,8,51309,30188,2678,Cash,21121,2023,5
+1939,2023-01-23,Vivek,Jaipur,Rajasthan,North,Office,Mouse,9,66492,42012,281,Net Banking,24480,2023,1
+1940,2024-12-22,Karan,Delhi,Delhi,North,Electronics,Laptop,6,60946,43262,1523,Cash,17684,2024,12
+1941,2023-08-27,Karan,Chennai,Tamil Nadu,South,Furniture,Chair,2,2088,1893,1439,Card,195,2023,8
+1942,2023-09-24,Pooja,Jaipur,Rajasthan,North,Office,Mouse,6,38392,31910,2684,Net Banking,6482,2023,9
+1943,2023-04-22,Rahul,Delhi,Delhi,North,Office,Notebook,2,63593,49254,631,Card,14339,2023,4
+1944,2023-01-17,Pooja,Chennai,Tamil Nadu,South,Office,Mouse,6,32842,22002,836,Cash,10840,2023,1
+1945,2023-06-26,Vivek,Indore,MP,Central,Furniture,Table,3,40616,32007,2628,Net Banking,8609,2023,6
+1946,2023-06-27,Arjun,Mumbai,Maharashtra,West,Office,Mouse,6,15204,12734,876,Net Banking,2470,2023,6
+1947,2023-05-09,Pooja,Indore,MP,Central,Electronics,Laptop,4,8492,7174,2132,Card,1318,2023,5
+1948,2024-03-07,Sneha,Chennai,Tamil Nadu,South,Furniture,Chair,8,52516,36014,44,Cash,16502,2024,3
+1949,2024-11-02,Rahul,Chennai,Tamil Nadu,South,Office,Keyboard,7,47783,37114,743,Cash,10669,2024,11
+1950,2023-08-05,Pooja,Mumbai,Maharashtra,West,Furniture,Table,4,25127,19764,1017,Cash,5363,2023,8
+1951,2024-02-02,Pooja,Indore,MP,Central,Furniture,Table,5,33881,26804,62,Net Banking,7077,2024,2
+1952,2024-09-04,Sneha,Jaipur,Rajasthan,North,Furniture,Chair,7,5376,3928,2687,UPI,1448,2024,9
+1953,2023-06-26,Aman,Chennai,Tamil Nadu,South,Furniture,Table,2,32273,21782,124,UPI,10491,2023,6
+1954,2024-11-12,Rohan,Indore,MP,Central,Office,Notebook,5,10872,7715,33,Cash,3157,2024,11
+1955,2024-10-16,Vivek,Mumbai,Maharashtra,West,Office,Mouse,7,15417,13060,461,Card,2357,2024,10
+1956,2023-03-11,Sneha,Indore,MP,Central,Electronics,Mobile,8,16433,10003,107,UPI,6430,2023,3
+1957,2024-05-21,Arjun,Chennai,Tamil Nadu,South,Furniture,Chair,9,54289,45335,2,Cash,8954,2024,5
+1958,2024-04-20,Rohan,Indore,MP,Central,Office,Notebook,1,33531,22456,2993,Cash,11075,2024,4
+1959,2023-09-01,Priya,Indore,MP,Central,Furniture,Sofa,7,71412,43441,2002,Net Banking,27971,2023,9
+1960,2023-09-11,Rohan,Mumbai,Maharashtra,West,Furniture,Sofa,2,51130,36029,2498,Card,15101,2023,9
+1961,2023-11-09,Arjun,Delhi,Delhi,North,Furniture,Table,5,23098,17534,662,Cash,5564,2023,11
+1962,2023-07-28,Neha,Mumbai,Maharashtra,West,Furniture,Sofa,4,23824,16675,2253,Card,7149,2023,7
+1963,2023-08-02,Neha,Delhi,Delhi,North,Office,Keyboard,4,10818,9403,880,UPI,1415,2023,8
+1964,2023-03-18,Neha,Mumbai,Maharashtra,West,Electronics,Laptop,6,25648,15485,2681,Net Banking,10163,2023,3
+1965,2024-12-24,Rahul,Delhi,Delhi,North,Electronics,Mobile,5,45263,26646,1618,UPI,18617,2024,12
+1966,2023-09-13,Neha,Delhi,Delhi,North,Electronics,Monitor,4,51547,38453,2170,Net Banking,13094,2023,9
+1967,2024-03-07,Vivek,Delhi,Delhi,North,Electronics,Monitor,7,11697,7962,739,Net Banking,3735,2024,3
+1968,2023-11-03,Karan,Jaipur,Rajasthan,North,Electronics,Laptop,3,70169,49216,2904,Card,20953,2023,11
+1969,2023-08-20,Aman,Chennai,Tamil Nadu,South,Furniture,Table,5,55983,34388,302,Card,21595,2023,8
+1970,2023-04-15,Vivek,Jaipur,Rajasthan,North,Office,Keyboard,7,39577,34086,967,Cash,5491,2023,4
+1971,2023-03-07,Karan,Indore,MP,Central,Electronics,Monitor,6,43001,32775,593,Cash,10226,2023,3
+1972,2024-10-11,Pooja,Indore,MP,Central,Electronics,Monitor,1,32394,24669,2408,Net Banking,7725,2024,10
+1973,2023-11-06,Vivek,Indore,MP,Central,Electronics,Laptop,7,58272,42376,832,Net Banking,15896,2023,11
+1974,2023-11-14,Karan,Indore,MP,Central,Furniture,Table,5,73930,46674,189,Net Banking,27256,2023,11
+1975,2024-03-31,Priya,Indore,MP,Central,Office,Keyboard,2,30163,19278,2027,Card,10885,2024,3
+1976,2024-05-24,Karan,Delhi,Delhi,North,Electronics,Monitor,4,60571,40437,2237,Card,20134,2024,5
+1977,2023-07-05,Rohan,Delhi,Delhi,North,Electronics,Mobile,3,72860,47944,2287,Net Banking,24916,2023,7
+1978,2024-09-01,Neha,Delhi,Delhi,North,Furniture,Table,2,15256,9523,1589,UPI,5733,2024,9
+1979,2024-01-29,Arjun,Indore,MP,Central,Electronics,Monitor,3,70486,44962,1452,Card,25524,2024,1
+1980,2023-04-18,Karan,Indore,MP,Central,Office,Notebook,7,40354,25478,1430,UPI,14876,2023,4
+1981,2023-06-18,Rohan,Jaipur,Rajasthan,North,Office,Mouse,6,51883,43457,714,Net Banking,8426,2023,6
+1982,2024-06-13,Rahul,Delhi,Delhi,North,Office,Notebook,9,17044,11148,1112,UPI,5896,2024,6
+1983,2024-09-24,Vivek,Jaipur,Rajasthan,North,Electronics,Monitor,4,4223,2773,2071,Cash,1450,2024,9
+1984,2024-08-01,Karan,Indore,MP,Central,Office,Keyboard,3,6036,4899,1443,Net Banking,1137,2024,8
+1985,2023-04-22,Sneha,Delhi,Delhi,North,Furniture,Table,9,18478,11410,1302,Card,7068,2023,4
+1986,2023-08-25,Arjun,Delhi,Delhi,North,Electronics,Laptop,4,63089,46671,427,Cash,16418,2023,8
+1987,2023-01-30,Priya,Chennai,Tamil Nadu,South,Electronics,Mobile,4,77702,47503,2150,Cash,30199,2023,1
+1988,2023-01-06,Arjun,Mumbai,Maharashtra,West,Electronics,Mobile,1,11067,8636,2779,Cash,2431,2023,1
+1989,2024-10-25,Neha,Chennai,Tamil Nadu,South,Electronics,Mobile,10,61816,41136,856,UPI,20680,2024,10
+1990,2024-11-06,Aman,Delhi,Delhi,North,Electronics,Mobile,2,78554,46766,162,Card,31788,2024,11
+1991,2024-09-14,Priya,Chennai,Tamil Nadu,South,Office,Notebook,3,68177,40781,2357,Net Banking,27396,2024,9
+1992,2024-05-22,Aman,Delhi,Delhi,North,Electronics,Mobile,2,50634,32993,614,Net Banking,17641,2024,5
+1993,2024-09-09,Rohan,Jaipur,Rajasthan,North,Electronics,Mobile,3,65890,41055,2156,Card,24835,2024,9
+1994,2024-02-03,Priya,Indore,MP,Central,Furniture,Chair,2,33595,26947,2983,UPI,6648,2024,2
+1995,2023-05-07,Arjun,Delhi,Delhi,North,Office,Mouse,9,75326,49306,870,Card,26020,2023,5
+1996,2023-09-13,Pooja,Jaipur,Rajasthan,North,Furniture,Table,4,53434,31449,837,Cash,21985,2023,9
+1997,2023-01-30,Rahul,Chennai,Tamil Nadu,South,Office,Notebook,9,60758,42718,1845,Cash,18040,2023,1
+1998,2024-02-07,Vivek,Delhi,Delhi,North,Furniture,Table,3,21258,15049,1174,Card,6209,2024,2
+1999,2024-02-07,Arjun,Indore,MP,Central,Office,Notebook,4,18647,12248,456,Net Banking,6399,2024,2
+2000,2023-06-30,Priya,Delhi,Delhi,North,Furniture,Table,10,11815,10353,2303,Cash,1462,2023,6
+1499,2023-03-10,Pooja,Chennai,Tamil Nadu,South,Electronics,Monitor,5,82517,49020,2228,Card,33497,2023,3
